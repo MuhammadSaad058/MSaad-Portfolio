@@ -1,16 +1,10 @@
 import { useEffect, useState } from "react";
 import Hero from "@/components/Hero";
-import TrustTicker from "@/components/TrustTicker";
 import Services from "@/components/Services";
-import WhyMe from "@/components/WhyMe";
-import CodeVelocity from "@/components/CodeVelocity";
-import Blueprints from "@/components/Blueprints";
 import Projects from "@/components/Projects";
-import Estimator from "@/components/Estimator";
 import PricingProcess from "@/components/PricingProcess";
 import AboutSpecialist from "@/components/AboutSpecialist";
 import EngineeringJourney from "@/components/EngineeringJourney";
-import Reviews from "@/components/Reviews";
 import FAQ from "@/components/FAQ";
 import ContactCTA from "@/components/ContactCTA";
 import Footer from "@/components/Footer";
@@ -23,15 +17,11 @@ const Index = () => {
     const handleScroll = () => {
       const sections = [
         "hero",
-        "about",
         "services",
-        "why-me",
-        "blueprints",
         "projects",
-        "estimator",
+        "about",
         "pricing",
         "experience",
-        "reviews",
         "faq",
         "contact",
       ];
@@ -62,19 +52,13 @@ const Index = () => {
   }, [activeSection]);
 
   return (
-    <div className="scroll-smooth bg-transparent text-slate-100 min-h-screen relative selection:bg-cyan-500/30 selection:text-cyan-200">
+    <div className="scroll-smooth bg-transparent text-ink min-h-screen relative selection:bg-brand-soft selection:text-brand">
       <Hero />
-      <AboutSpecialist />
-      <TrustTicker />
       <Services />
-      <WhyMe />
-      <CodeVelocity />
-      <Blueprints />
       <Projects />
-      <Estimator />
+      <AboutSpecialist />
       <PricingProcess />
       <EngineeringJourney />
-      <Reviews />
       <FAQ />
       <ContactCTA />
       <Footer />

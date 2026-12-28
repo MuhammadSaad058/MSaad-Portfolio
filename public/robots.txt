@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-
-# Canonical Sitemap
-Sitemap: https://m-saad-portfolio-six.vercel.app/sitemap.xml

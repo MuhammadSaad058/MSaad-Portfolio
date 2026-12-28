@@ -20,10 +20,17 @@ export default {
 		extend: {
 			fontFamily: {
 				sans: ['Inter', 'system-ui', 'sans-serif'],
-				heading: ['Space Grotesk', 'sans-serif'],
+				heading: ['Schibsted Grotesk', 'sans-serif'],
 				mono: ['JetBrains Mono', 'monospace'],
 			},
 			colors: {
+				/* Site palette: use these names in components instead of raw colours */
+				ink: '#10201b',
+				body: '#3f4b47',
+				soft: '#5b6763',
+				line: { DEFAULT: '#dbe3df', strong: '#b3c0ba' },
+				mist: '#f5f8f6',
+				brand: { DEFAULT: '#0b5c4c', dark: '#084136', soft: '#e4f0eb' },
 				border: 'hsl(var(--border))',
 				'border-hover': 'hsl(var(--border-hover))',
 				input: 'hsl(var(--input))',
@@ -72,20 +79,6 @@ export default {
 					hover: 'hsl(var(--card-hover))',
 					foreground: 'hsl(var(--card-foreground))'
 				}
-			},
-			backgroundImage: {
-				'gradient-primary': 'var(--gradient-primary)',
-				'gradient-cyan-blue': 'var(--gradient-cyan-blue)',
-				'gradient-blue-purple': 'var(--gradient-blue-purple)',
-				'gradient-surface': 'var(--gradient-surface)',
-				'gradient-hero': 'var(--gradient-hero)',
-			},
-			boxShadow: {
-				'sm': 'var(--shadow-sm)',
-				'md': 'var(--shadow-md)',
-				'lg': 'var(--shadow-lg)',
-				'glow': 'var(--shadow-glow)',
-				'glow-accent': 'var(--shadow-glow-accent)',
 			},
 			borderRadius: {
 				lg: 'var(--radius)',

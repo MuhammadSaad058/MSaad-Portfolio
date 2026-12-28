@@ -29,9 +29,8 @@ export interface Translations {
   nav: {
     home: string;
     services: string;
-    blueprints: string;
+    experience: string;
     projects: string;
-    estimator: string;
     pricing: string;
     about: string;
     faq: string;
@@ -47,10 +46,8 @@ export interface Translations {
     headlinePart2: string;
     subheadline: string;
     exploreApps: string;
-    estimateCost: string;
     appsShipped: string;
     experience: string;
-    clientRating: string;
     storePass: string;
     tabs: {
       talk2learn: string;
@@ -60,11 +57,6 @@ export interface Translations {
     };
   };
   services: {
-    badge: string;
-    title: string;
-    subtitle: string;
-  };
-  whyMe: {
     badge: string;
     title: string;
     subtitle: string;
@@ -103,16 +95,6 @@ export interface Translations {
       viewPlayStore: string;
     };
   };
-  estimator: {
-    badge: string;
-    title: string;
-    subtitle: string;
-    realTime: string;
-    investment: string;
-    timeline: string;
-    discussWhatsApp: string;
-    sendEmail: string;
-  };
   pricing: {
     badge: string;
     title: string;
@@ -146,29 +128,26 @@ const translations: Record<LanguageCode, Translations> = {
     nav: {
       home: "Home",
       services: "Services",
-      blueprints: "Blueprints",
+      experience: "Experience",
       projects: "Projects",
-      estimator: "Estimator",
       pricing: "Pricing",
       about: "About",
       faq: "FAQ",
       contact: "Contact",
       letsTalk: "Instant WhatsApp",
       availableForHire: "Open for Hire",
-      orderApp: "Order Your App",
+      orderApp: "Start a project",
       resume: "Resume",
     },
     hero: {
-      badge: "Available for New Projects & Product Sprints",
-      headlinePart1: "Software Engineer & Full-Stack Developer.",
-      headlinePart2: "Building Web, Mobile & AI Solutions.",
+      badge: "Available for new projects",
+      headlinePart1: "Full-Stack AI Developer",
+      headlinePart2: "AI chatbots, business websites, mobile apps and games.",
       subheadline:
-        "Designing and engineering end-to-end digital products — from high-performance web applications and dashboards (React.js, Next.js) to cross-platform mobile apps (React Native, Flutter) and scalable cloud backends with AI-assisted workflows.",
-      exploreApps: "Explore Shipped Apps",
-      estimateCost: "Estimate Project Cost",
+        "I help businesses and startups turn an idea into a working product. You work directly with me from the first call to launch: design, development, AI features, cloud backend and support.",
+      exploreApps: "See my work",
       appsShipped: "Production Products",
       experience: "Years Experience",
-      clientRating: "Client Rating",
       storePass: "Store Pass Rate",
       tabs: {
         talk2learn: "Talk2Learn",
@@ -178,20 +157,14 @@ const translations: Record<LanguageCode, Translations> = {
       },
     },
     services: {
-      badge: "02 / End-to-End Capabilities",
-      title: "SPECIALIZED APP SERVICES",
+      badge: "End-to-End Capabilities",
+      title: "What I can build for you",
       subtitle:
-        "Full-cycle mobile app and web engineering — from product architecture to App Store publishing. High-performance software designed to drive user retention, scalability, and startup success.",
-    },
-    whyMe: {
-      badge: "03 / Competitive Advantage",
-      title: "WHY CLIENTS CHOOSE TO WORK WITH ME",
-      subtitle:
-        "High-impact mobile software engineering combining pixel-perfect UI fidelity, 60fps performance, and enterprise-grade architecture that scales effortlessly.",
+        "One developer for the whole job, whether you need a chatbot for your business, a new website, a mobile app or a game.",
     },
     projects: {
-      badge: "01 / Shipped Products & Case Studies",
-      title: "FEATURED APPLICATIONS",
+      badge: "Shipped Products & Case Studies",
+      title: "Apps I have shipped",
       subtitle:
         "Production-ready mobile applications engineered for startups and clients worldwide — with live App Store, Google Play, and enterprise deployments.",
       viewCaseStudy: "View Case Study",
@@ -224,42 +197,31 @@ const translations: Record<LanguageCode, Translations> = {
         viewPlayStore: "Google Play Store",
       },
     },
-    estimator: {
-      badge: "04 / Transparent Pricing & Scope",
-      title: "INSTANT MOBILE PROJECT ESTIMATOR",
-      subtitle:
-        "Select your target architecture, desired hardware features, and design status to get an instant cost and timeline estimate for your custom mobile build.",
-      realTime: "Real-Time Estimate",
-      investment: "Estimated Investment",
-      timeline: "Estimated Timeline",
-      discussWhatsApp: "Discuss This Estimate on WhatsApp",
-      sendEmail: "Send Project Brief via Email",
-    },
     pricing: {
-      badge: "05 / Engagement Models",
-      title: "TRANSPARENT FIXED PRICING",
+      badge: "Engagement Models",
+      title: "Mobile app pricing",
       subtitle:
-        "Simple, predictable ways to collaborate. No surprise invoices, no bloated agency markups — just direct senior engineering with weekly interactive test builds.",
-      unblockPill: "Need quick unblocking? Book consultation on WhatsApp →",
+        "Fixed starting prices for app projects, with weekly test builds. Websites, chatbots, automation and games are quoted per project after a short chat.",
+      unblockPill: "Not sure what it will cost? Ask me on WhatsApp",
     },
     about: {
-      badge: "01 / Engineering Profile",
-      title: "SOFTWARE ENGINEER & FULL-STACK BUILDER",
+      badge: "Engineering Profile",
+      title: "About Muhammad Saad",
       subtitle:
-        "Designing, building, and deploying scalable web, mobile, and AI solutions engineered for real-world impact.",
+        "Full-stack developer for web, mobile and AI projects.",
       downloadResume: "Download Full CV (.PDF)",
     },
     faq: {
-      badge: "09 / Client FAQ",
-      title: "FREQUENTLY ASKED QUESTIONS",
+      badge: "Client FAQ",
+      title: "Frequently asked questions",
       subtitle:
         "Everything you need to know about timelines, code ownership, store publishing guarantees, and engagement terms.",
     },
     contact: {
       badge: "Available Now",
-      title: "LET'S BUILD YOUR NEXT MOBILE APP",
+      title: "Tell me what you want to build",
       subtitle:
-        "Have a startup idea or enterprise mobile project? Reach out directly via WhatsApp for an immediate response or submit your project brief below.",
+        "Send a short description on WhatsApp or use the form. A rough idea is enough to start.",
       chatWhatsApp: "Chat on WhatsApp (Direct)",
       sendBrief: "Send Project Inquiry",
     },
@@ -423,29 +385,26 @@ const translations: Record<LanguageCode, Translations> = {
     nav: {
       home: "Accueil",
       services: "Services",
-      blueprints: "Solutions",
+      experience: "Expérience",
       projects: "Projets",
-      estimator: "Estimateur",
       pricing: "Tarifs",
       about: "À Propos",
       faq: "FAQ",
       contact: "Contact",
       letsTalk: "WhatsApp Direct",
       availableForHire: "Disponible",
-      orderApp: "Commander l'App",
+      orderApp: "Démarrer un projet",
       resume: "Mon CV",
     },
     hero: {
-      badge: "Disponible pour Projets Web, Mobiles & Sprints",
-      headlinePart1: "Ingénieur Logiciel & Développeur Full-Stack.",
-      headlinePart2: "Solutions Web, Mobiles & IA Performantes.",
+      badge: "Disponible pour de nouveaux projets",
+      headlinePart1: "Développeur Full-Stack & IA",
+      headlinePart2: "Chatbots IA, sites web, applications mobiles et jeux.",
       subheadline:
-        "Conception de produits numériques de bout en bout — applications web haute performance (React.js, Next.js), applications mobiles multiplateformes (React Native, Flutter) et architectures cloud évolutives avec intégrations IA.",
-      exploreApps: "Découvrir les Projets",
-      estimateCost: "Estimer le Coût du Projet",
+        "J'aide les entreprises et les startups à transformer une idée en produit fonctionnel. Vous travaillez directement avec moi, du premier appel au lancement : design, développement, fonctions IA, backend cloud et support.",
+      exploreApps: "Voir mes projets",
       appsShipped: "Produits en Production",
       experience: "Années d'Expérience",
-      clientRating: "Avis Clients",
       storePass: "Taux de Validation Store",
       tabs: {
         talk2learn: "Talk2Learn",
@@ -455,20 +414,14 @@ const translations: Record<LanguageCode, Translations> = {
       },
     },
     services: {
-      badge: "02 / Compétences Clés",
-      title: "SERVICES D'INGÉNIERIE MOBILE",
+      badge: "Compétences Clés",
+      title: "Ce que je peux créer pour vous",
       subtitle:
-        "Développement mobile et web complet — de l'architecture logicielle à la publication sur les stores. Logiciels haute performance conçus pour maximiser l'engagement, la scalabilité et le succès des startups.",
-    },
-    whyMe: {
-      badge: "03 / Pourquoi Me Choisir",
-      title: "POURQUOI TRAVAILLER AVEC MOI",
-      subtitle:
-        "Ingénierie mobile à fort impact alliant design soigné au pixel près, performances réactives à 60 fps et architecture cloud robuste qui évolue sans effort.",
+        "Un seul développeur pour tout le projet : chatbot pour votre entreprise, nouveau site web, application mobile ou jeu.",
     },
     projects: {
-      badge: "01 / Applications Livrées & Études de Cas",
-      title: "RÉALISATIONS MAJEURES",
+      badge: "Applications Livrées & Études de Cas",
+      title: "Réalisations majeures",
       subtitle:
         "Applications mobiles prêtes pour la production conçues pour des startups et des entreprises mondiales — disponibles sur l'App Store, Google Play et en déploiement entreprise.",
       viewCaseStudy: "Étude de Cas",
@@ -501,42 +454,31 @@ const translations: Record<LanguageCode, Translations> = {
         viewPlayStore: "Google Play Store",
       },
     },
-    estimator: {
-      badge: "04 / Devis Instantané & Périmètre",
-      title: "ESTIMATEUR DE PROJET MOBILE",
-      subtitle:
-        "Sélectionnez votre architecture cible, les fonctionnalités matérielles souhaitées et l'état de votre design pour obtenir une estimation immédiate de budget et de calendrier.",
-      realTime: "Estimation en Temps Réel",
-      investment: "Investissement Estimé",
-      timeline: "Délai Estimé",
-      discussWhatsApp: "Discuter de ce Devis sur WhatsApp",
-      sendEmail: "Envoyer le Brief par Email",
-    },
     pricing: {
-      badge: "05 / Modèles d'Engagement",
-      title: "TARIFS FORFAITAIRES TRANSPARENTS",
+      badge: "Modèles d'Engagement",
+      title: "Tarifs des applications mobiles",
       subtitle:
-        "Des modalités de collaboration claires et sans surprise. Pas de factures imprévues, pas de surcoûts d'agence — uniquement un travail direct d'ingénieur senior avec versions de test chaque semaine.",
+        "Prix de départ fixes pour les applications, avec des versions de test chaque semaine. Sites web, chatbots, automatisation et jeux font l'objet d'un devis après un court échange.",
       unblockPill: "Besoin d'un déblocage rapide ? Réserver sur WhatsApp →",
     },
     about: {
-      badge: "01 / Profil de l'Ingénieur",
-      title: "INGÉNIEUR LOGICIEL & FULL-STACK",
+      badge: "Profil de l'Ingénieur",
+      title: "À propos de Muhammad Saad",
       subtitle:
-        "Conception de solutions web, mobiles et IA conçues pour un impact concret avec plus de 11 applications en production.",
+        "Développeur full-stack pour vos projets web, mobiles et IA.",
       downloadResume: "Télécharger le CV (.PDF)",
     },
     faq: {
-      badge: "09 / FAQ Clients",
-      title: "QUESTIONS FRÉQUEMMENT POSÉES",
+      badge: "FAQ Clients",
+      title: "Questions fréquemment posées",
       subtitle:
         "Toutes les réponses à vos questions sur les délais, la propriété du code source, la garantie de validation sur les stores et les modalités de travail.",
     },
     contact: {
       badge: "Disponible Immédiatement",
-      title: "CRÉONS VOTRE PROCHAINE APPLICATION",
+      title: "Dites-moi ce que vous voulez créer",
       subtitle:
-        "Vous avez une idée de startup ou un projet d'application mobile d'entreprise ? Contactez-moi directement sur WhatsApp pour une réponse rapide ou soumettez votre brief ci-dessous.",
+        "Envoyez une courte description sur WhatsApp ou utilisez le formulaire. Une idée générale suffit pour commencer.",
       chatWhatsApp: "Discuter sur WhatsApp (Direct)",
       sendBrief: "Envoyer une Demande de Projet",
     },
@@ -700,29 +642,26 @@ const translations: Record<LanguageCode, Translations> = {
     nav: {
       home: "Inicio",
       services: "Servicios",
-      blueprints: "Soluciones",
+      experience: "Experiencia",
       projects: "Proyectos",
-      estimator: "Calculadora",
       pricing: "Precios",
       about: "Sobre Mí",
       faq: "FAQ",
       contact: "Contacto",
       letsTalk: "WhatsApp Directo",
       availableForHire: "Disponible",
-      orderApp: "Pedir App",
+      orderApp: "Iniciar un proyecto",
       resume: "Currículum",
     },
     hero: {
-      badge: "Disponible para Proyectos Web, Móviles & Sprints",
-      headlinePart1: "Ingeniero de Software y Desarrollador Full-Stack.",
-      headlinePart2: "Soluciones Web, Móviles y de IA Escalables.",
+      badge: "Disponible para nuevos proyectos",
+      headlinePart1: "Desarrollador Full-Stack e IA",
+      headlinePart2: "Chatbots con IA, sitios web, apps móviles y juegos.",
       subheadline:
-        "Diseño e ingeniería de productos digitales integrales — desde aplicaciones web y paneles de control (React.js, Next.js) hasta aplicaciones móviles multiplataforma (React Native, Flutter) e integraciones inteligentes de IA.",
-      exploreApps: "Ver Proyectos Publicados",
-      estimateCost: "Calcular Coste del Proyecto",
+        "Ayudo a empresas y startups a convertir una idea en un producto que funciona. Trabaja directamente conmigo desde la primera llamada hasta el lanzamiento: diseño, desarrollo, funciones de IA, backend en la nube y soporte.",
+      exploreApps: "Ver mi trabajo",
       appsShipped: "Productos en Producción",
       experience: "Años de Experiencia",
-      clientRating: "Calificación de Clientes",
       storePass: "Aprobación en Tiendas",
       tabs: {
         talk2learn: "Talk2Learn",
@@ -732,20 +671,14 @@ const translations: Record<LanguageCode, Translations> = {
       },
     },
     services: {
-      badge: "02 / Capacidades Clave",
-      title: "SERVICIOS DE DESARROLLO MÓVIL",
+      badge: "Capacidades Clave",
+      title: "Lo que puedo crear para usted",
       subtitle:
-        "Desarrollo completo de aplicaciones móviles y web — desde la arquitectura del producto hasta el despliegue en App Store y Google Play. Software de alto rendimiento enfocado en la retención y el crecimiento de startups.",
-    },
-    whyMe: {
-      badge: "03 / Ventaja Competitiva",
-      title: "POR QUÉ TRABAJAR CONMIGO",
-      subtitle:
-        "Ingeniería de software móvil de alto nivel que une diseño fiel al píxel, fluidez a 60 fps y arquitectura escalable para empresas.",
+        "Un solo desarrollador para todo el proyecto: un chatbot para su empresa, un sitio web nuevo, una app móvil o un juego.",
     },
     projects: {
-      badge: "01 / Productos Publicados y Estudios de Caso",
-      title: "APLICACIONES DESTACADAS",
+      badge: "Productos Publicados y Estudios de Caso",
+      title: "Aplicaciones destacadas",
       subtitle:
         "Aplicaciones móviles listas para producción desarrolladas para startups y clientes de todo el mundo — con lanzamientos activos en App Store, Google Play e implementaciones corporativas.",
       viewCaseStudy: "Caso de Estudio",
@@ -778,42 +711,31 @@ const translations: Record<LanguageCode, Translations> = {
         viewPlayStore: "Google Play Store",
       },
     },
-    estimator: {
-      badge: "04 / Estimación Inmediata de Coste",
-      title: "CALCULADORA DE PROYECTO MÓVIL",
-      subtitle:
-        "Seleccione la arquitectura, los componentes de hardware requeridos y el estado de su diseño para obtener un cálculo inmediato de inversión y tiempo de entrega.",
-      realTime: "Estimación en Tiempo Real",
-      investment: "Inversión Estimada",
-      timeline: "Plazo Estimado",
-      discussWhatsApp: "Consultar esta Estimación por WhatsApp",
-      sendEmail: "Enviar Especificación por Email",
-    },
     pricing: {
-      badge: "05 / Modelos de Contratación",
-      title: "PRECIOS FIJOS Y TRANSPARENTES",
+      badge: "Modelos de Contratación",
+      title: "Precios de apps móviles",
       subtitle:
-        "Colaboración directa, predecible y sin sorpresas. Sin sobrecostes de intermediarios — solo desarrollo de nivel senior con versiones interactivas de prueba cada semana.",
+        "Precios iniciales fijos para apps, con versiones de prueba cada semana. Los sitios web, chatbots, automatizaciones y juegos se presupuestan por proyecto tras una breve conversación.",
       unblockPill: "¿Necesita un desbloqueo técnico urgente? Consulte por WhatsApp →",
     },
     about: {
-      badge: "01 / Perfil Profesional",
-      title: "INGENIERO DE SOFTWARE Y FULL-STACK",
+      badge: "Perfil Profesional",
+      title: "Sobre Muhammad Saad",
       subtitle:
-        "Creación de soluciones web, móviles y de IA diseñadas para un impacto real con más de 11 aplicaciones en producción.",
+        "Desarrollador full-stack para proyectos web, móviles y de IA.",
       downloadResume: "Descargar CV Completo (.PDF)",
     },
     faq: {
-      badge: "09 / Preguntas Frecuentes",
-      title: "PREGUNTAS FRECUENTES",
+      badge: "Preguntas Frecuentes",
+      title: "Preguntas frecuentes",
       subtitle:
         "Todo lo que necesita saber sobre plazos de entrega, propiedad del código fuente, garantías de publicación en tiendas y metodología de trabajo.",
     },
     contact: {
       badge: "Disponible Ahora",
-      title: "CONSTRUYAMOS SU PRÓXIMA APLICACIÓN",
+      title: "Cuénteme qué quiere crear",
       subtitle:
-        "¿Tiene una idea para una startup o un proyecto móvil empresarial? Escríbame por WhatsApp para una respuesta inmediata o envíe los detalles de su proyecto a continuación.",
+        "Envíe una breve descripción por WhatsApp o use el formulario. Una idea general basta para empezar.",
       chatWhatsApp: "Chatear en WhatsApp (Directo)",
       sendBrief: "Enviar Solicitud de Proyecto",
     },
@@ -977,29 +899,26 @@ const translations: Record<LanguageCode, Translations> = {
     nav: {
       home: "Início",
       services: "Serviços",
-      blueprints: "Soluções",
+      experience: "Experiência",
       projects: "Projetos",
-      estimator: "Calculadora",
       pricing: "Preços",
       about: "Sobre",
       faq: "FAQ",
       contact: "Contato",
       letsTalk: "WhatsApp Direto",
       availableForHire: "Disponível",
-      orderApp: "Pedir Aplicativo",
+      orderApp: "Iniciar um projeto",
       resume: "Currículo",
     },
     hero: {
-      badge: "Disponível para Novos Projetos Web, Mobile & Sprints",
-      headlinePart1: "Engenheiro de Software & Desenvolvedor Full-Stack.",
-      headlinePart2: "Soluções Web, Mobile e IA de Alto Impacto.",
+      badge: "Disponível para novos projetos",
+      headlinePart1: "Desenvolvedor Full-Stack e IA",
+      headlinePart2: "Chatbots com IA, sites, aplicativos móveis e jogos.",
       subheadline:
-        "Desenvolvimento de ponta a ponta de produtos digitais — de aplicações web e dashboards de alta performance (React.js, Next.js) a aplicativos móveis multiplataforma (React Native, Flutter) e integrações inteligentes com IA.",
-      exploreApps: "Ver Projetos Lançados",
-      estimateCost: "Calcular Custo do App",
+        "Ajudo empresas e startups a transformar uma ideia em um produto que funciona. Você trabalha diretamente comigo da primeira conversa ao lançamento: design, desenvolvimento, recursos de IA, backend na nuvem e suporte.",
+      exploreApps: "Ver meu trabalho",
       appsShipped: "Produtos em Produção",
       experience: "Anos de Experiência",
-      clientRating: "Avaliação dos Clientes",
       storePass: "Aprovação nas Lojas",
       tabs: {
         talk2learn: "Talk2Learn",
@@ -1009,20 +928,14 @@ const translations: Record<LanguageCode, Translations> = {
       },
     },
     services: {
-      badge: "02 / Habilidades Especializadas",
-      title: "SERVIÇOS DE ENGENHARIA MOBILE",
+      badge: "Habilidades Especializadas",
+      title: "O que posso criar para você",
       subtitle:
-        "Desenvolvimento mobile e web de ponta a ponta — da arquitetura à aprovação nas lojas. Software de alto padrão desenhado para retenção, escalabilidade e sucesso de startups.",
-    },
-    whyMe: {
-      badge: "03 / Diferencial Competitivo",
-      title: "POR QUE TRABALHAR COMIGO",
-      subtitle:
-        "Engenharia mobile de alto impacto unindo acabamento impecável, desempenho fluido a 60 fps e infraestrutura em nuvem estável e escalável.",
+        "Um só desenvolvedor para todo o projeto: chatbot para sua empresa, site novo, aplicativo móvel ou jogo.",
     },
     projects: {
-      badge: "01 / Projetos Lançados e Estudos de Caso",
-      title: "APLICATIVOS EM DESTAQUE",
+      badge: "Projetos Lançados e Estudos de Caso",
+      title: "Aplicativos em destaque",
       subtitle:
         "Aplicativos móveis de nível de produção desenvolvidos para startups e clientes em todo o mundo — com publicações ativas na App Store, Google Play e soluções corporativas.",
       viewCaseStudy: "Estudo de Caso",
@@ -1055,42 +968,31 @@ const translations: Record<LanguageCode, Translations> = {
         viewPlayStore: "Google Play Store",
       },
     },
-    estimator: {
-      badge: "04 / Estimativa Rápida de Orçamento",
-      title: "CALCULADORA DE PROJETO MOBILE",
-      subtitle:
-        "Selecione a plataforma desejada, os recursos nativos e o status do design para obter uma estimativa transparente de investimento e cronograma.",
-      realTime: "Estimativa em Tempo Real",
-      investment: "Investimento Estimado",
-      timeline: "Prazo Estimado",
-      discussWhatsApp: "Conversar sobre a Estimativa no WhatsApp",
-      sendEmail: "Enviar Escopo por E-mail",
-    },
     pricing: {
-      badge: "05 / Modelos de Contratação",
-      title: "VALORES FIXOS E TRANSPARENTES",
+      badge: "Modelos de Contratação",
+      title: "Preços de aplicativos móveis",
       subtitle:
-        "Parceria direta e sem surpresas. Sem faturas extras, sem intermediários — apenas engenharia sênior com entregas testáveis semanais.",
+        "Preços iniciais fixos para aplicativos, com versões de teste semanais. Sites, chatbots, automações e jogos têm orçamento por projeto após uma conversa rápida.",
       unblockPill: "Precisa de suporte urgente? Fale pelo WhatsApp →",
     },
     about: {
-      badge: "01 / Perfil Profissional",
-      title: "ENGENHEIRO DE SOFTWARE & FULL-STACK",
+      badge: "Perfil Profissional",
+      title: "Sobre Muhammad Saad",
       subtitle:
-        "Construindo soluções web, mobile e IA projetadas para impacto real com mais de 11 aplicações em produção.",
+        "Desenvolvedor full-stack para projetos web, mobile e IA.",
       downloadResume: "Baixar Currículo (.PDF)",
     },
     faq: {
-      badge: "09 / Perguntas Frequentes",
-      title: "DÚVIDAS FREQUENTES",
+      badge: "Perguntas Frequentes",
+      title: "Dúvidas frequentes",
       subtitle:
         "Tudo o que você precisa saber sobre prazos, entrega do código-fonte, garantia de aprovação nas lojas e dinâmica de trabalho.",
     },
     contact: {
       badge: "Disponibilidade Imediata",
-      title: "VAMOS CRIAR SEU PRÓXIMO APLICATIVO",
+      title: "Conte o que você quer criar",
       subtitle:
-        "Tem uma ideia de negócio ou um aplicativo para sua empresa? Chame diretamente no WhatsApp para resposta rápida ou preencha o formulário abaixo.",
+        "Envie uma breve descrição pelo WhatsApp ou use o formulário. Uma ideia geral já basta para começar.",
       chatWhatsApp: "Conversar no WhatsApp (Direto)",
       sendBrief: "Enviar Proposta de Projeto",
     },
@@ -1254,29 +1156,26 @@ const translations: Record<LanguageCode, Translations> = {
     nav: {
       home: "首页",
       services: "业务范畴",
-      blueprints: "技术方案",
+      experience: "工作经历",
       projects: "实战案例",
-      estimator: "成本测算",
       pricing: "服务定价",
       about: "关于专家",
       faq: "常见问题",
       contact: "即刻联络",
       letsTalk: "WhatsApp 直联",
       availableForHire: "接受雇佣中",
-      orderApp: "即刻定制应用",
+      orderApp: "开始项目",
       resume: "个人履历",
     },
     hero: {
-      badge: "开放承接全新 Web、移动端与 AI 产品研发",
-      headlinePart1: "全栈软件工程师 & 数字化产品架构师。",
-      headlinePart2: "交付高性能 Web、移动端与 AI 解决方案。",
+      badge: "现可承接新项目",
+      headlinePart1: "全栈 AI 开发工程师",
+      headlinePart2: "AI 聊天机器人、企业网站、移动应用与游戏。",
       subheadline:
-        "专注于端到端数字化产品工程研发 — 从高并发 Web 应用与管理后台 (React.js, Next.js) 到跨端移动应用 (React Native, Flutter) 与前沿 AI 智能工作流，助力初创公司与企业实现业务突破。",
-      exploreApps: "浏览已上线应用",
-      estimateCost: "在线测算项目成本",
+        "我帮助企业和初创团队把想法变成可用的产品。从首次沟通到上线，您直接与我合作：设计、开发、AI 功能、云端后端与后续支持。",
+      exploreApps: "查看作品",
       appsShipped: "已交付商业产品",
       experience: "专业软件工程年限",
-      clientRating: "全平台客户五星好评",
       storePass: "应用商店过审率",
       tabs: {
         talk2learn: "Talk2Learn",
@@ -1286,19 +1185,13 @@ const translations: Record<LanguageCode, Translations> = {
       },
     },
     services: {
-      badge: "02 / 核心研发能力",
-      title: "移动全栈专业技术服务",
+      badge: "核心研发能力",
+      title: "我能为您开发什么",
       subtitle:
-        "贯穿全生命周期的移动与 Web 端研发工程 — 从软件架构选型、代码编写到双端商店发布审核。用高性能代码驱动用户留存、高并发负载与初创商业成功。",
-    },
-    whyMe: {
-      badge: "03 / 独特竞争优势",
-      title: "为何选择与我深度合作",
-      subtitle:
-        "高标准工程实施，将像素级保真设计、60fps 满帧性能与可无缝扩展的企业级微服务云架构融为一体。",
+        "无论是企业聊天机器人、新网站、移动应用还是游戏，整个项目由一位开发者负责。",
     },
     projects: {
-      badge: "01 / 交付产品与实战案例",
+      badge: "交付产品与实战案例",
       title: "精选应用作品集",
       subtitle:
         "面向全球初创企业与商业客户交付的高并发移动应用 — 均已上线 App Store、Google Play 及企业级独立分发。",
@@ -1332,42 +1225,31 @@ const translations: Record<LanguageCode, Translations> = {
         viewPlayStore: "前往 Google Play Store",
       },
     },
-    estimator: {
-      badge: "04 / 透明成本与周期测算",
-      title: "移动项目即时成本测算器",
-      subtitle:
-        "选择您的技术栈架构、硬件集成需求及当前设计稿完成度，获取即时透明的工期与预算评估。",
-      realTime: "实时预算评估",
-      investment: "预估总研发投入",
-      timeline: "预估交付周期",
-      discussWhatsApp: "通过 WhatsApp 详聊方案细节",
-      sendEmail: "通过 Email 发送项目需求清单",
-    },
     pricing: {
-      badge: "05 / 合作模式",
-      title: "透明一口价定价体系",
+      badge: "合作模式",
+      title: "移动应用价格",
       subtitle:
-        "清晰明了、预算可控的合作机制。绝无隐形加价与中介层层抽成 — 由资深全栈工程师直接沟通，每周交付可测试版本。",
+        "应用项目采用固定起步价，每周提供测试版本。网站、聊天机器人、自动化和游戏在简短沟通后按项目报价。",
       unblockPill: "需要紧急技术攻坚与疑难问题排查？即刻预约技术咨询 →",
     },
     about: {
-      badge: "01 / 工程师档案",
-      title: "全栈软件工程师 & 数字化方案构建者",
+      badge: "工程师档案",
+      title: "关于 Muhammad Saad",
       subtitle:
-        "打造具备真实业务影响力的 Web、移动端与 AI 解决方案，已成功交付上线 11+ 款商业化生产级产品。",
+        "承接 Web、移动端与 AI 项目的全栈开发者。",
       downloadResume: "下载完整简历 (.PDF)",
     },
     faq: {
-      badge: "09 / 常见咨询",
+      badge: "常见咨询",
       title: "常见疑问解答",
       subtitle:
         "涵盖研发交付周期、100% 源码知识产权归属、应用商店过审兜底保证与合作保障流程。",
     },
     contact: {
       badge: "随时在线响应",
-      title: "启动您的下一款卓越移动应用",
+      title: "告诉我您想做什么",
       subtitle:
-        "无论您是探索中的初创团队还是寻求业务升级的成熟企业，欢迎直接通过 WhatsApp 即刻畅聊，或提交您的需求要点。",
+        "通过 WhatsApp 发送简短说明，或填写表单。有大致想法即可开始。",
       chatWhatsApp: "WhatsApp 极速联络 (直通工程师)",
       sendBrief: "提交项目需求表单",
     },
@@ -1551,6 +1433,10 @@ export const LanguageProvider = ({ children }: { children: ReactNode }) => {
     setLangCode(code);
     localStorage.setItem("preferred_lang", code);
   };
+
+  useEffect(() => {
+    document.documentElement.lang = langCode;
+  }, [langCode]);
 
   const currentLanguage = languages.find((l) => l.code === langCode) || languages[0];
   const t = translations[langCode] || translations.en;

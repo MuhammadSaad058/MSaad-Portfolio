@@ -1,11 +1,9 @@
-import { useState } from "react";
+import SectionHeading from "@/components/SectionHeading";
 import { ChevronDown } from "lucide-react";
-import { motion, AnimatePresence } from "framer-motion";
 import { useLanguage } from "@/context/LanguageContext";
 
 const FAQ = () => {
   const { t } = useLanguage();
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   const faqs = [
     {
@@ -35,64 +33,24 @@ const FAQ = () => {
   ];
 
   return (
-    <section id="faq" className="py-24 relative bg-transparent border-t border-white/[0.06]">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <section id="faq" className="py-16 lg:py-24 relative bg-transparent border-t border-line">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Header */}
-        <div className="text-center mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold tracking-widest uppercase border border-cyan-500/30 bg-cyan-500/5 text-cyan-400 mb-4">
-            {t.faq.badge}
-          </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-heading text-white tracking-tight mb-4">
-            {t.faq.title}
-          </h2>
-          <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
-            {t.faq.subtitle}
-          </p>
+        <div className="mb-10 lg:mb-14">
+          <SectionHeading title={t.faq.title} subtitle={t.faq.subtitle} />
         </div>
 
-        {/* Accordion */}
-        <div className="space-y-4">
-          {faqs.map((faq, idx) => {
-            const isOpen = openIndex === idx;
-            return (
-              <div
-                key={idx}
-                className="rounded-2xl bg-[#0c1222]/80 border border-white/[0.08] hover:border-cyan-500/30 transition-all overflow-hidden"
-              >
-                <button
-                  onClick={() => setOpenIndex(isOpen ? null : idx)}
-                  className="w-full text-left p-6 sm:p-7 flex items-center justify-between gap-4"
-                >
-                  <span className="text-base sm:text-lg font-bold font-heading text-white">
-                    {faq.q}
-                  </span>
-                  <div
-                    className={`w-7 h-7 rounded-full bg-white/[0.04] border border-white/10 flex items-center justify-center flex-shrink-0 transition-transform duration-300 ${
-                      isOpen ? "rotate-180 bg-cyan-500/20 text-cyan-400 border-cyan-500/40" : "text-slate-400"
-                    }`}
-                  >
-                    <ChevronDown className="w-4 h-4" />
-                  </div>
-                </button>
-
-                <AnimatePresence>
-                  {isOpen && (
-                    <motion.div
-                      initial={{ opacity: 0, height: 0 }}
-                      animate={{ opacity: 1, height: "auto" }}
-                      exit={{ opacity: 0, height: 0 }}
-                      transition={{ duration: 0.25 }}
-                    >
-                      <div className="px-6 sm:px-7 pb-6 text-sm text-slate-300 leading-relaxed border-t border-white/[0.04] pt-4">
-                        {faq.a}
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
-              </div>
-            );
-          })}
+        <div className="divide-y divide-line border-y border-line">
+          {faqs.map((faq, idx) => (
+            <details key={faq.q} open={idx === 0} className="group">
+              <summary className="flex items-center justify-between gap-4 py-5 cursor-pointer list-none text-base sm:text-lg font-semibold text-ink hover:text-brand transition-colors [&::-webkit-details-marker]:hidden">
+                {faq.q}
+                <ChevronDown className="w-5 h-5 shrink-0 text-soft transition-transform group-open:rotate-180" />
+              </summary>
+              <p className="pb-6 pr-8 text-body leading-relaxed">{faq.a}</p>
+            </details>
+          ))}
         </div>
 
       </div>
@@ -101,4 +59,3 @@ const FAQ = () => {
 };
 
 export default FAQ;
-
