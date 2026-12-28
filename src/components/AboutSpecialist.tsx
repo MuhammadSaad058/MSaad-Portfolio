@@ -14,7 +14,7 @@ const skillGroups = [
   { name: "Mobile", skills: ["React Native", "Flutter", "Expo", "Reanimated 3", "React Navigation", "GoRouter"] },
   { name: "Backend & data", skills: ["Firebase Firestore", "Supabase", "Node.js REST APIs", "SQL / PostgreSQL", "MongoDB", "Agora WebRTC SFU"] },
   { name: "State & architecture", skills: ["Redux Toolkit", "Zustand", "Riverpod", "BLoC", "Context API", "TanStack Query"] },
-  { name: "Game development", skills: ["Real-time multiplayer", "Reanimated 3", "Gesture Handler", "Supabase Realtime", "Leaderboards & progression"] },
+  { name: "Game development", skills: ["Unity", "Real-time multiplayer", "Reanimated 3", "Gesture Handler", "Supabase Realtime", "Leaderboards & progression"] },
   { name: "AI-assisted development", skills: ["Cursor", "Google Antigravity", "GitHub Copilot"] },
   { name: "Release", skills: ["App Store Connect", "Google Play Console", "TestFlight & CI/CD"] },
 ];
