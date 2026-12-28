@@ -69,6 +69,7 @@ const person = {
     "Supabase",
     "Agora WebRTC",
     "Game Development",
+    "Unity",
   ],
 };
 
