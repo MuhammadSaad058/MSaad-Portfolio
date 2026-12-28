@@ -12,6 +12,8 @@ export interface ProjectItem {
   liveStoreType: "googlePlay" | "appStore" | "both" | "production";
   iconImage: string;
   fullImage: string;
+  /** Small version of the store screenshot for grids */
+  posterImage: string;
   imageAlt: string;
   summary: string;
   problem: string;
@@ -37,6 +39,7 @@ export const projectsData: ProjectItem[] = [
     liveStoreType: "both",
     iconImage: "/talk2learn-logo.webp",
     fullImage: "/talk2learn-screen.webp",
+    posterImage: "/posters/talk2learn.webp",
     imageAlt: "Talk2Learn mobile app interface displaying live audio video conversation rooms powered by Agora WebRTC",
     summary:
       "High-performance cross-platform language learning application featuring multi-user live audio and video streaming rooms, real-time presence indicators, and low-latency interactive discussion channels.",
@@ -75,6 +78,7 @@ export const projectsData: ProjectItem[] = [
     liveStoreType: "googlePlay",
     iconImage: "/quit-puffing-icon.webp",
     fullImage: "/quit-puffing-screen.webp",
+    posterImage: "/posters/quit-puffing.webp",
     imageAlt: "Quit Puffing smoking cessation mobile application UI showing health recovery milestones and craving timer",
     summary:
       "A comprehensive, interactive Flutter application designed to assist smokers in breaking nicotine dependency through positive psychology, gamification, and evidence-based biological recovery timelines.",
@@ -112,6 +116,7 @@ export const projectsData: ProjectItem[] = [
     liveStoreType: "both",
     iconImage: "/medroof-icon.webp",
     fullImage: "/medroof-screen.webp",
+    posterImage: "/posters/medroof.webp",
     imageAlt: "Medroof telemedicine mobile app consultation booking and doctor video consultation screen",
     summary:
       "Comprehensive on-demand telemedicine and wellness mobile application connecting patients with licensed physicians for live Agora WebRTC consultations, digital prescriptions, and on-demand spa/hydration treatments.",
@@ -148,6 +153,7 @@ export const projectsData: ProjectItem[] = [
     liveStoreType: "googlePlay",
     iconImage: "/propermech-screen.webp",
     fullImage: "/propermech-screen.webp",
+    posterImage: "/posters/propermech.webp",
     imageAlt: "ProperMech car repair marketplace app customer screen displaying vehicle diagnostic booking",
     summary:
       "Complete automotive service mobile platform where vehicle owners manage car maintenance records, locate nearby certified mechanics, request repair quotes, and monitor job progress live.",
@@ -184,6 +190,7 @@ export const projectsData: ProjectItem[] = [
     liveStoreType: "googlePlay",
     iconImage: "/propermech-pro-screen.webp",
     fullImage: "/propermech-pro-screen.webp",
+    posterImage: "/posters/propermech-pro.webp",
     imageAlt: "ProperMech Pro mechanic dispatch interface showing AI service writer repair estimates",
     summary:
       "Professional mobile application for automotive technicians and workshops to manage daily schedules, accept dispatch jobs, track order parts, and generate repair reports via an AI Service Writer.",
@@ -220,6 +227,7 @@ export const projectsData: ProjectItem[] = [
     liveStoreType: "appStore",
     iconImage: "/souvenir-screen.webp",
     fullImage: "/souvenir-screen.webp",
+    posterImage: "/posters/souvenir.webp",
     imageAlt: "Souvenir Store iOS mobile shopping application product catalog and cart screen",
     summary:
       "Premium shopping mobile application on iOS designed for discovering bespoke souvenirs, personalized gifts, seamless cart checkout with Stripe, and real-time delivery status.",
@@ -256,6 +264,7 @@ export const projectsData: ProjectItem[] = [
     liveStoreType: "both",
     iconImage: "/activity-maps-screen.webp",
     fullImage: "/activity-maps-screen.webp",
+    posterImage: "/posters/activity-maps.webp",
     imageAlt: "Activity Maps mobile app interface showing Google Maps pin clustering and venue reservations",
     summary:
       "Comprehensive local events and venue discovery application where contributors submit locations and users explore interactive maps, make reservations, and check in with digital barcodes.",
@@ -292,6 +301,7 @@ export const projectsData: ProjectItem[] = [
     liveStoreType: "googlePlay",
     iconImage: "/tapwars-screen.webp",
     fullImage: "/tapwars-screen.webp",
+    posterImage: "/posters/tapwars.webp",
     imageAlt: "Tap Wars mobile game screen showing fast-paced multiplayer tapping arena and leaderboard",
     summary:
       "High-adrenaline tap-based mobile game featuring real-time multiplayer tournaments, animated theme switcher, global leaderboards, achievements, and low-latency Supabase state sync.",
@@ -328,6 +338,7 @@ export const projectsData: ProjectItem[] = [
     liveStoreType: "both",
     iconImage: "/savorconnect-screen.webp",
     fullImage: "/savorconnect-screen.webp",
+    posterImage: "/posters/savorconnect.webp",
     imageAlt: "SavorConnect food delivery application UI displaying menu customization and live driver tracking",
     summary:
       "Intuitive food delivery mobile application designed for seamless restaurant discovery, item customization, real-time GPS courier tracking, and smooth checkout via Stripe.",
@@ -364,6 +375,7 @@ export const projectsData: ProjectItem[] = [
     liveStoreType: "googlePlay",
     iconImage: "/vcrow-screen.webp",
     fullImage: "/vcrow-screen.webp",
+    posterImage: "/posters/vcrow.webp",
     imageAlt: "VCROW educational app screen showing parent analytics charts and student quiz modules",
     summary:
       "Comprehensive dual-portal education ecosystem connecting parents and schools with real-time academic charts, device restriction management, and curriculum question sets.",

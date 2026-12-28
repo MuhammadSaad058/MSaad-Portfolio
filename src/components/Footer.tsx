@@ -12,6 +12,7 @@ const Footer = () => {
     { label: "Services", href: "/#services" },
     { label: "Blueprints", href: "/#blueprints" },
     { label: "Projects", href: "/#projects" },
+    { label: "Game development", href: "/#game-development" },
     { label: "Estimator", href: "/#estimator" },
     { label: "Pricing", href: "/#pricing" },
     { label: "Experience", href: "/#experience" },
@@ -20,7 +21,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="bg-transparent backdrop-blur-md border-t border-white/[0.06] pt-16 pb-12 text-slate-400 relative z-10">
+    <footer className="bg-transparent border-t border-white/[0.06] pt-16 pb-12 text-slate-400 relative z-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 mb-12">
           
@@ -29,7 +30,7 @@ const Footer = () => {
             <span className="text-2xl font-bold font-heading text-white tracking-tight">
               Muhammad Saad
             </span>
-            <p className="text-xs sm:text-sm text-slate-400 max-w-sm leading-relaxed">
+            <p className="text-sm text-slate-400 max-w-sm leading-relaxed">
               Software Engineer and Full-Stack Developer specializing in web applications (React, Next.js), cross-platform mobile apps (React Native, Flutter), and scalable cloud backends.
             </p>
             <div className="flex items-center gap-3 pt-2">
@@ -76,7 +77,7 @@ const Footer = () => {
 
           {/* Quick Nav (4 cols) */}
           <div className="lg:col-span-4 space-y-3">
-            <div className="text-xs font-bold uppercase tracking-wider text-white font-heading">
+            <div className="text-xs font-bold text-white font-heading">
               Navigation
             </div>
             <div className="grid grid-cols-2 gap-2 text-xs">
@@ -94,7 +95,7 @@ const Footer = () => {
 
           {/* Contact Summary (3 cols) */}
           <div className="lg:col-span-3 space-y-3">
-            <div className="text-xs font-bold uppercase tracking-wider text-white font-heading">
+            <div className="text-xs font-bold text-white font-heading">
               Direct Contact
             </div>
             <div className="space-y-1.5 text-xs text-slate-400">
@@ -115,7 +116,7 @@ const Footer = () => {
         </div>
 
         {/* Bottom bar */}
-        <div className="pt-8 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div className="pt-8 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
           <div>
             © {currentYear} Muhammad Saad. All rights reserved.
           </div>

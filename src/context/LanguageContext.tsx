@@ -178,20 +178,20 @@ const translations: Record<LanguageCode, Translations> = {
       },
     },
     services: {
-      badge: "02 / End-to-End Capabilities",
-      title: "SPECIALIZED APP SERVICES",
+      badge: "End-to-End Capabilities",
+      title: "What I build",
       subtitle:
         "Full-cycle mobile app and web engineering — from product architecture to App Store publishing. High-performance software designed to drive user retention, scalability, and startup success.",
     },
     whyMe: {
-      badge: "03 / Competitive Advantage",
-      title: "WHY CLIENTS CHOOSE TO WORK WITH ME",
+      badge: "Competitive Advantage",
+      title: "Why clients choose to work with me",
       subtitle:
         "High-impact mobile software engineering combining pixel-perfect UI fidelity, 60fps performance, and enterprise-grade architecture that scales effortlessly.",
     },
     projects: {
-      badge: "01 / Shipped Products & Case Studies",
-      title: "FEATURED APPLICATIONS",
+      badge: "Shipped Products & Case Studies",
+      title: "Apps I have shipped",
       subtitle:
         "Production-ready mobile applications engineered for startups and clients worldwide — with live App Store, Google Play, and enterprise deployments.",
       viewCaseStudy: "View Case Study",
@@ -225,8 +225,8 @@ const translations: Record<LanguageCode, Translations> = {
       },
     },
     estimator: {
-      badge: "04 / Transparent Pricing & Scope",
-      title: "INSTANT MOBILE PROJECT ESTIMATOR",
+      badge: "Transparent Pricing & Scope",
+      title: "Estimate your project",
       subtitle:
         "Select your target architecture, desired hardware features, and design status to get an instant cost and timeline estimate for your custom mobile build.",
       realTime: "Real-Time Estimate",
@@ -236,28 +236,28 @@ const translations: Record<LanguageCode, Translations> = {
       sendEmail: "Send Project Brief via Email",
     },
     pricing: {
-      badge: "05 / Engagement Models",
-      title: "TRANSPARENT FIXED PRICING",
+      badge: "Engagement Models",
+      title: "Transparent fixed pricing",
       subtitle:
         "Simple, predictable ways to collaborate. No surprise invoices, no bloated agency markups — just direct senior engineering with weekly interactive test builds.",
       unblockPill: "Need quick unblocking? Book consultation on WhatsApp →",
     },
     about: {
-      badge: "01 / Engineering Profile",
-      title: "SOFTWARE ENGINEER & FULL-STACK BUILDER",
+      badge: "Engineering Profile",
+      title: "About Muhammad Saad",
       subtitle:
         "Designing, building, and deploying scalable web, mobile, and AI solutions engineered for real-world impact.",
       downloadResume: "Download Full CV (.PDF)",
     },
     faq: {
-      badge: "09 / Client FAQ",
-      title: "FREQUENTLY ASKED QUESTIONS",
+      badge: "Client FAQ",
+      title: "Frequently asked questions",
       subtitle:
         "Everything you need to know about timelines, code ownership, store publishing guarantees, and engagement terms.",
     },
     contact: {
       badge: "Available Now",
-      title: "LET'S BUILD YOUR NEXT MOBILE APP",
+      title: "Let's build your next app",
       subtitle:
         "Have a startup idea or enterprise mobile project? Reach out directly via WhatsApp for an immediate response or submit your project brief below.",
       chatWhatsApp: "Chat on WhatsApp (Direct)",
@@ -455,20 +455,20 @@ const translations: Record<LanguageCode, Translations> = {
       },
     },
     services: {
-      badge: "02 / Compétences Clés",
-      title: "SERVICES D'INGÉNIERIE MOBILE",
+      badge: "Compétences Clés",
+      title: "Services d'ingénierie mobile",
       subtitle:
         "Développement mobile et web complet — de l'architecture logicielle à la publication sur les stores. Logiciels haute performance conçus pour maximiser l'engagement, la scalabilité et le succès des startups.",
     },
     whyMe: {
-      badge: "03 / Pourquoi Me Choisir",
-      title: "POURQUOI TRAVAILLER AVEC MOI",
+      badge: "Pourquoi Me Choisir",
+      title: "Pourquoi travailler avec moi",
       subtitle:
         "Ingénierie mobile à fort impact alliant design soigné au pixel près, performances réactives à 60 fps et architecture cloud robuste qui évolue sans effort.",
     },
     projects: {
-      badge: "01 / Applications Livrées & Études de Cas",
-      title: "RÉALISATIONS MAJEURES",
+      badge: "Applications Livrées & Études de Cas",
+      title: "Réalisations majeures",
       subtitle:
         "Applications mobiles prêtes pour la production conçues pour des startups et des entreprises mondiales — disponibles sur l'App Store, Google Play et en déploiement entreprise.",
       viewCaseStudy: "Étude de Cas",
@@ -502,8 +502,8 @@ const translations: Record<LanguageCode, Translations> = {
       },
     },
     estimator: {
-      badge: "04 / Devis Instantané & Périmètre",
-      title: "ESTIMATEUR DE PROJET MOBILE",
+      badge: "Devis Instantané & Périmètre",
+      title: "Estimateur de projet mobile",
       subtitle:
         "Sélectionnez votre architecture cible, les fonctionnalités matérielles souhaitées et l'état de votre design pour obtenir une estimation immédiate de budget et de calendrier.",
       realTime: "Estimation en Temps Réel",
@@ -513,28 +513,28 @@ const translations: Record<LanguageCode, Translations> = {
       sendEmail: "Envoyer le Brief par Email",
     },
     pricing: {
-      badge: "05 / Modèles d'Engagement",
-      title: "TARIFS FORFAITAIRES TRANSPARENTS",
+      badge: "Modèles d'Engagement",
+      title: "Tarifs forfaitaires transparents",
       subtitle:
         "Des modalités de collaboration claires et sans surprise. Pas de factures imprévues, pas de surcoûts d'agence — uniquement un travail direct d'ingénieur senior avec versions de test chaque semaine.",
       unblockPill: "Besoin d'un déblocage rapide ? Réserver sur WhatsApp →",
     },
     about: {
-      badge: "01 / Profil de l'Ingénieur",
-      title: "INGÉNIEUR LOGICIEL & FULL-STACK",
+      badge: "Profil de l'Ingénieur",
+      title: "Ingénieur logiciel & full-stack",
       subtitle:
         "Conception de solutions web, mobiles et IA conçues pour un impact concret avec plus de 11 applications en production.",
       downloadResume: "Télécharger le CV (.PDF)",
     },
     faq: {
-      badge: "09 / FAQ Clients",
-      title: "QUESTIONS FRÉQUEMMENT POSÉES",
+      badge: "FAQ Clients",
+      title: "Questions fréquemment posées",
       subtitle:
         "Toutes les réponses à vos questions sur les délais, la propriété du code source, la garantie de validation sur les stores et les modalités de travail.",
     },
     contact: {
       badge: "Disponible Immédiatement",
-      title: "CRÉONS VOTRE PROCHAINE APPLICATION",
+      title: "Créons votre prochaine application",
       subtitle:
         "Vous avez une idée de startup ou un projet d'application mobile d'entreprise ? Contactez-moi directement sur WhatsApp pour une réponse rapide ou soumettez votre brief ci-dessous.",
       chatWhatsApp: "Discuter sur WhatsApp (Direct)",
@@ -732,20 +732,20 @@ const translations: Record<LanguageCode, Translations> = {
       },
     },
     services: {
-      badge: "02 / Capacidades Clave",
-      title: "SERVICIOS DE DESARROLLO MÓVIL",
+      badge: "Capacidades Clave",
+      title: "Servicios de desarrollo móvil",
       subtitle:
         "Desarrollo completo de aplicaciones móviles y web — desde la arquitectura del producto hasta el despliegue en App Store y Google Play. Software de alto rendimiento enfocado en la retención y el crecimiento de startups.",
     },
     whyMe: {
-      badge: "03 / Ventaja Competitiva",
-      title: "POR QUÉ TRABAJAR CONMIGO",
+      badge: "Ventaja Competitiva",
+      title: "Por qué trabajar conmigo",
       subtitle:
         "Ingeniería de software móvil de alto nivel que une diseño fiel al píxel, fluidez a 60 fps y arquitectura escalable para empresas.",
     },
     projects: {
-      badge: "01 / Productos Publicados y Estudios de Caso",
-      title: "APLICACIONES DESTACADAS",
+      badge: "Productos Publicados y Estudios de Caso",
+      title: "Aplicaciones destacadas",
       subtitle:
         "Aplicaciones móviles listas para producción desarrolladas para startups y clientes de todo el mundo — con lanzamientos activos en App Store, Google Play e implementaciones corporativas.",
       viewCaseStudy: "Caso de Estudio",
@@ -779,8 +779,8 @@ const translations: Record<LanguageCode, Translations> = {
       },
     },
     estimator: {
-      badge: "04 / Estimación Inmediata de Coste",
-      title: "CALCULADORA DE PROYECTO MÓVIL",
+      badge: "Estimación Inmediata de Coste",
+      title: "Calculadora de proyecto móvil",
       subtitle:
         "Seleccione la arquitectura, los componentes de hardware requeridos y el estado de su diseño para obtener un cálculo inmediato de inversión y tiempo de entrega.",
       realTime: "Estimación en Tiempo Real",
@@ -790,28 +790,28 @@ const translations: Record<LanguageCode, Translations> = {
       sendEmail: "Enviar Especificación por Email",
     },
     pricing: {
-      badge: "05 / Modelos de Contratación",
-      title: "PRECIOS FIJOS Y TRANSPARENTES",
+      badge: "Modelos de Contratación",
+      title: "Precios fijos y transparentes",
       subtitle:
         "Colaboración directa, predecible y sin sorpresas. Sin sobrecostes de intermediarios — solo desarrollo de nivel senior con versiones interactivas de prueba cada semana.",
       unblockPill: "¿Necesita un desbloqueo técnico urgente? Consulte por WhatsApp →",
     },
     about: {
-      badge: "01 / Perfil Profesional",
-      title: "INGENIERO DE SOFTWARE Y FULL-STACK",
+      badge: "Perfil Profesional",
+      title: "Ingeniero de software y full-stack",
       subtitle:
         "Creación de soluciones web, móviles y de IA diseñadas para un impacto real con más de 11 aplicaciones en producción.",
       downloadResume: "Descargar CV Completo (.PDF)",
     },
     faq: {
-      badge: "09 / Preguntas Frecuentes",
-      title: "PREGUNTAS FRECUENTES",
+      badge: "Preguntas Frecuentes",
+      title: "Preguntas frecuentes",
       subtitle:
         "Todo lo que necesita saber sobre plazos de entrega, propiedad del código fuente, garantías de publicación en tiendas y metodología de trabajo.",
     },
     contact: {
       badge: "Disponible Ahora",
-      title: "CONSTRUYAMOS SU PRÓXIMA APLICACIÓN",
+      title: "Construyamos su próxima aplicación",
       subtitle:
         "¿Tiene una idea para una startup o un proyecto móvil empresarial? Escríbame por WhatsApp para una respuesta inmediata o envíe los detalles de su proyecto a continuación.",
       chatWhatsApp: "Chatear en WhatsApp (Directo)",
@@ -1009,20 +1009,20 @@ const translations: Record<LanguageCode, Translations> = {
       },
     },
     services: {
-      badge: "02 / Habilidades Especializadas",
-      title: "SERVIÇOS DE ENGENHARIA MOBILE",
+      badge: "Habilidades Especializadas",
+      title: "Serviços de engenharia mobile",
       subtitle:
         "Desenvolvimento mobile e web de ponta a ponta — da arquitetura à aprovação nas lojas. Software de alto padrão desenhado para retenção, escalabilidade e sucesso de startups.",
     },
     whyMe: {
-      badge: "03 / Diferencial Competitivo",
-      title: "POR QUE TRABALHAR COMIGO",
+      badge: "Diferencial Competitivo",
+      title: "Por que trabalhar comigo",
       subtitle:
         "Engenharia mobile de alto impacto unindo acabamento impecável, desempenho fluido a 60 fps e infraestrutura em nuvem estável e escalável.",
     },
     projects: {
-      badge: "01 / Projetos Lançados e Estudos de Caso",
-      title: "APLICATIVOS EM DESTAQUE",
+      badge: "Projetos Lançados e Estudos de Caso",
+      title: "Aplicativos em destaque",
       subtitle:
         "Aplicativos móveis de nível de produção desenvolvidos para startups e clientes em todo o mundo — com publicações ativas na App Store, Google Play e soluções corporativas.",
       viewCaseStudy: "Estudo de Caso",
@@ -1056,8 +1056,8 @@ const translations: Record<LanguageCode, Translations> = {
       },
     },
     estimator: {
-      badge: "04 / Estimativa Rápida de Orçamento",
-      title: "CALCULADORA DE PROJETO MOBILE",
+      badge: "Estimativa Rápida de Orçamento",
+      title: "Calculadora de projeto mobile",
       subtitle:
         "Selecione a plataforma desejada, os recursos nativos e o status do design para obter uma estimativa transparente de investimento e cronograma.",
       realTime: "Estimativa em Tempo Real",
@@ -1067,28 +1067,28 @@ const translations: Record<LanguageCode, Translations> = {
       sendEmail: "Enviar Escopo por E-mail",
     },
     pricing: {
-      badge: "05 / Modelos de Contratação",
-      title: "VALORES FIXOS E TRANSPARENTES",
+      badge: "Modelos de Contratação",
+      title: "Valores fixos e transparentes",
       subtitle:
         "Parceria direta e sem surpresas. Sem faturas extras, sem intermediários — apenas engenharia sênior com entregas testáveis semanais.",
       unblockPill: "Precisa de suporte urgente? Fale pelo WhatsApp →",
     },
     about: {
-      badge: "01 / Perfil Profissional",
-      title: "ENGENHEIRO DE SOFTWARE & FULL-STACK",
+      badge: "Perfil Profissional",
+      title: "Engenheiro de software & full-stack",
       subtitle:
         "Construindo soluções web, mobile e IA projetadas para impacto real com mais de 11 aplicações em produção.",
       downloadResume: "Baixar Currículo (.PDF)",
     },
     faq: {
-      badge: "09 / Perguntas Frequentes",
-      title: "DÚVIDAS FREQUENTES",
+      badge: "Perguntas Frequentes",
+      title: "Dúvidas frequentes",
       subtitle:
         "Tudo o que você precisa saber sobre prazos, entrega do código-fonte, garantia de aprovação nas lojas e dinâmica de trabalho.",
     },
     contact: {
       badge: "Disponibilidade Imediata",
-      title: "VAMOS CRIAR SEU PRÓXIMO APLICATIVO",
+      title: "Vamos criar seu próximo aplicativo",
       subtitle:
         "Tem uma ideia de negócio ou um aplicativo para sua empresa? Chame diretamente no WhatsApp para resposta rápida ou preencha o formulário abaixo.",
       chatWhatsApp: "Conversar no WhatsApp (Direto)",
@@ -1286,19 +1286,19 @@ const translations: Record<LanguageCode, Translations> = {
       },
     },
     services: {
-      badge: "02 / 核心研发能力",
+      badge: "核心研发能力",
       title: "移动全栈专业技术服务",
       subtitle:
         "贯穿全生命周期的移动与 Web 端研发工程 — 从软件架构选型、代码编写到双端商店发布审核。用高性能代码驱动用户留存、高并发负载与初创商业成功。",
     },
     whyMe: {
-      badge: "03 / 独特竞争优势",
+      badge: "独特竞争优势",
       title: "为何选择与我深度合作",
       subtitle:
         "高标准工程实施，将像素级保真设计、60fps 满帧性能与可无缝扩展的企业级微服务云架构融为一体。",
     },
     projects: {
-      badge: "01 / 交付产品与实战案例",
+      badge: "交付产品与实战案例",
       title: "精选应用作品集",
       subtitle:
         "面向全球初创企业与商业客户交付的高并发移动应用 — 均已上线 App Store、Google Play 及企业级独立分发。",
@@ -1333,7 +1333,7 @@ const translations: Record<LanguageCode, Translations> = {
       },
     },
     estimator: {
-      badge: "04 / 透明成本与周期测算",
+      badge: "透明成本与周期测算",
       title: "移动项目即时成本测算器",
       subtitle:
         "选择您的技术栈架构、硬件集成需求及当前设计稿完成度，获取即时透明的工期与预算评估。",
@@ -1344,21 +1344,21 @@ const translations: Record<LanguageCode, Translations> = {
       sendEmail: "通过 Email 发送项目需求清单",
     },
     pricing: {
-      badge: "05 / 合作模式",
+      badge: "合作模式",
       title: "透明一口价定价体系",
       subtitle:
         "清晰明了、预算可控的合作机制。绝无隐形加价与中介层层抽成 — 由资深全栈工程师直接沟通，每周交付可测试版本。",
       unblockPill: "需要紧急技术攻坚与疑难问题排查？即刻预约技术咨询 →",
     },
     about: {
-      badge: "01 / 工程师档案",
+      badge: "工程师档案",
       title: "全栈软件工程师 & 数字化方案构建者",
       subtitle:
         "打造具备真实业务影响力的 Web、移动端与 AI 解决方案，已成功交付上线 11+ 款商业化生产级产品。",
       downloadResume: "下载完整简历 (.PDF)",
     },
     faq: {
-      badge: "09 / 常见咨询",
+      badge: "常见咨询",
       title: "常见疑问解答",
       subtitle:
         "涵盖研发交付周期、100% 源码知识产权归属、应用商店过审兜底保证与合作保障流程。",
@@ -1551,6 +1551,10 @@ export const LanguageProvider = ({ children }: { children: ReactNode }) => {
     setLangCode(code);
     localStorage.setItem("preferred_lang", code);
   };
+
+  useEffect(() => {
+    document.documentElement.lang = langCode;
+  }, [langCode]);
 
   const currentLanguage = languages.find((l) => l.code === langCode) || languages[0];
   const t = translations[langCode] || translations.en;

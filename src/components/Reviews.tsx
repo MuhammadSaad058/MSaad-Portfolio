@@ -1,5 +1,5 @@
+import SectionHeading from "@/components/SectionHeading";
 import { Star, Quote } from "lucide-react";
-import { motion } from "framer-motion";
 
 const Reviews = () => {
   const reviews = [
@@ -42,32 +42,20 @@ const Reviews = () => {
   ];
 
   return (
-    <section id="reviews" className="py-24 relative bg-transparent border-t border-white/[0.06]">
+    <section id="reviews" className="py-16 lg:py-24 relative bg-transparent border-t border-white/[0.06]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold tracking-widest uppercase border border-cyan-500/30 bg-cyan-500/5 text-cyan-400 mb-4">
-            08 / Client Trust &amp; Social Proof
-          </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-heading text-white tracking-tight mb-4">
-            WHAT FOUNDERS &amp; CLIENTS SAY
-          </h2>
-          <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
-            Direct feedback from product leads, operations directors, and startup founders who have successfully built and shipped mobile apps with me.
-          </p>
+        <div className="mb-10 lg:mb-14">
+          <SectionHeading title={<>What founders and clients say</>} subtitle={<>Direct feedback from product leads, operations directors, and startup founders who have successfully built and shipped mobile apps with me.</>} />
         </div>
 
         {/* Reviews Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-7">
           {reviews.map((r, idx) => (
-            <motion.div
+            <div
               key={idx}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: idx * 0.1 }}
-              className="p-7 sm:p-8 rounded-2xl bg-[#0c1222]/80 border border-white/[0.08] hover:border-cyan-500/30 transition-all duration-300 flex flex-col justify-between relative group"
+              className="p-7 sm:p-8 rounded-2xl bg-[#0d1424] border border-white/[0.08] hover:border-cyan-500/30 transition-all duration-300 flex flex-col justify-between relative group"
             >
               <div>
                 {/* Rating Stars & Quote Icon */}
@@ -80,14 +68,14 @@ const Reviews = () => {
                   <Quote className="w-6 h-6 text-white/10 group-hover:text-cyan-500/20 transition-colors" />
                 </div>
 
-                <p className="text-slate-300 text-xs sm:text-sm leading-relaxed mb-6 italic">
+                <p className="text-slate-300 text-sm leading-relaxed mb-6 italic">
                   "{r.content}"
                 </p>
               </div>
 
               {/* Author Info */}
               <div className="flex items-center gap-3 pt-4 border-t border-white/[0.06]">
-                <div className="w-10 h-10 rounded-full bg-gradient-to-tr from-cyan-500 to-blue-600 flex items-center justify-center font-bold text-white text-xs font-heading">
+                <div className="w-10 h-10 rounded-full bg-cyan-800 flex items-center justify-center font-bold text-white text-xs font-heading">
                   {r.avatar}
                 </div>
                 <div>
@@ -97,12 +85,12 @@ const Reviews = () => {
                   <div className="text-xs text-slate-400">
                     {r.role}
                   </div>
-                  <div className="text-[11px] text-cyan-400 font-medium">
+                  <div className="text-xs text-cyan-400 font-medium">
                     {r.project}
                   </div>
                 </div>
               </div>
-            </motion.div>
+            </div>
           ))}
         </div>
 

@@ -1,5 +1,5 @@
-import { Smartphone, Zap, Database, Rocket, LayoutDashboard, Wrench, CheckCircle2, ArrowRight } from "lucide-react";
-import { motion } from "framer-motion";
+import SectionHeading from "@/components/SectionHeading";
+import { Smartphone, Zap, Database, Rocket, LayoutDashboard, Wrench, CheckCircle2, ArrowRight, ChevronDown } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 
 const Services = () => {
@@ -34,11 +34,10 @@ const Services = () => {
         "Full source code ownership with strict TypeScript architecture",
       ],
       ctaText: "Start Mobile Project",
-      borderColor: "hover:border-cyan-500/40",
       accentBg: "bg-cyan-500/10",
     },
     {
-      icon: <Rocket className="w-6 h-6 text-blue-400" />,
+      icon: <Rocket className="w-6 h-6 text-cyan-400" />,
       badge: "Rapid Launch",
       tagline: "From Wireframe to Store Release",
       title: "Startup MVP Engineering (2–4 Weeks)",
@@ -52,8 +51,7 @@ const Services = () => {
         "100% store submission ready with TestFlight beta deployment",
       ],
       ctaText: "Build My Startup MVP",
-      borderColor: "hover:border-blue-500/40",
-      accentBg: "bg-blue-500/10",
+      accentBg: "bg-cyan-500/10",
     },
     {
       icon: <Database className="w-6 h-6 text-emerald-400" />,
@@ -70,11 +68,10 @@ const Services = () => {
         "Push notifications delivery with FCM and Apple APNs",
       ],
       ctaText: "Integrate Backend",
-      borderColor: "hover:border-emerald-500/40",
       accentBg: "bg-emerald-500/10",
     },
     {
-      icon: <Zap className="w-6 h-6 text-purple-400" />,
+      icon: <Zap className="w-6 h-6 text-cyan-400" />,
       badge: "100% Approval",
       tagline: "Apple & Google Play Compliance",
       title: "App Store Publishing & Code Rescue",
@@ -88,11 +85,10 @@ const Services = () => {
         "Direct resolution of Apple Human Interface guideline issues",
       ],
       ctaText: "Publish My App",
-      borderColor: "hover:border-purple-500/40",
-      accentBg: "bg-purple-500/10",
+      accentBg: "bg-cyan-500/10",
     },
     {
-      icon: <LayoutDashboard className="w-6 h-6 text-indigo-400" />,
+      icon: <LayoutDashboard className="w-6 h-6 text-cyan-400" />,
       badge: "Web & SaaS",
       tagline: "Modern Responsive Portals",
       title: "React.js Web Apps & Admin Dashboards",
@@ -106,11 +102,10 @@ const Services = () => {
         "Optimized deployment on Vercel with automatic CI/CD pipelines",
       ],
       ctaText: "Build Web App",
-      borderColor: "hover:border-indigo-500/40",
-      accentBg: "bg-indigo-500/10",
+      accentBg: "bg-cyan-500/10",
     },
     {
-      icon: <Wrench className="w-6 h-6 text-amber-400" />,
+      icon: <Wrench className="w-6 h-6 text-cyan-400" />,
       badge: "Optimization",
       tagline: "Zero Stutter & Stability",
       title: "Performance Tuning & Bug Fixing",
@@ -124,33 +119,21 @@ const Services = () => {
         "Legacy package upgrades without breaking changes",
       ],
       ctaText: "Optimize My App",
-      borderColor: "hover:border-amber-500/40",
-      accentBg: "bg-amber-500/10",
+      accentBg: "bg-cyan-500/10",
     },
   ];
 
   return (
-    <section id="services" className="py-24 relative bg-transparent border-t border-white/[0.06]">
-      {/* Background radial glows */}
-      <div className="absolute top-1/4 right-0 w-[450px] h-[450px] bg-cyan-600/10 rounded-full blur-[140px] pointer-events-none" />
-      <div className="absolute bottom-10 left-0 w-[450px] h-[450px] bg-purple-600/10 rounded-full blur-[140px] pointer-events-none" />
+    <section id="services" className="py-16 lg:py-24 relative bg-transparent border-t border-white/[0.06]">
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold tracking-widest uppercase border border-cyan-500/30 bg-cyan-500/5 text-cyan-400 mb-4">
-            {t.services.badge}
-          </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-heading text-white tracking-tight mb-4">
-            {t.services.title}
-          </h2>
-          <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
-            {t.services.subtitle}
-          </p>
+        <div className="mb-10 lg:mb-14">
+          <SectionHeading title={t.services.title} subtitle={t.services.subtitle} />
 
           {/* Value Props Bar */}
-          <div className="flex flex-wrap justify-center gap-3 sm:gap-6 mt-8">
+          <div className="flex flex-wrap gap-3 mt-8">
             {valueProps.map((prop, idx) => (
               <div
                 key={idx}
@@ -166,13 +149,9 @@ const Services = () => {
         {/* 6 Services Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
           {services.map((service, index) => (
-            <motion.div
+            <div
               key={index}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: index * 0.08 }}
-              className={`rounded-2xl p-6 sm:p-7 bg-[#0c1222]/70 backdrop-blur-xl border border-white/[0.08] ${service.borderColor} transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_15px_35px_rgba(0,0,0,0.5)] flex flex-col justify-between group`}
+              className={`rounded-2xl p-6 sm:p-7 bg-[#0d1424] border border-white/[0.08] transition-all duration-300 flex flex-col justify-between group`}
             >
               <div>
                 {/* Header Icon + Badge */}
@@ -180,12 +159,12 @@ const Services = () => {
                   <div className={`p-3 rounded-xl ${service.accentBg} border border-white/10 group-hover:scale-110 transition-transform duration-300`}>
                     {service.icon}
                   </div>
-                  <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.06]">
+                  <span className="text-xs font-semibold text-slate-400 px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.06]">
                     {service.badge}
                   </span>
                 </div>
 
-                <div className="text-xs font-semibold text-cyan-400 uppercase tracking-wider mb-1">
+                <div className="text-xs font-semibold text-cyan-400 mb-1">
                   {service.tagline}
                 </div>
                 <h3 className="text-xl font-bold font-heading text-white mb-3 group-hover:text-cyan-300 transition-colors">
@@ -196,17 +175,20 @@ const Services = () => {
                 </p>
 
                 {/* Deliverables List */}
-                <div className="space-y-2.5 pt-4 border-t border-white/[0.06] mb-6">
-                  <div className="text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
-                    Key Deliverables:
-                  </div>
+                <details className="group/d border-t border-white/10 pt-4 mb-6">
+                  <summary className="flex items-center justify-between cursor-pointer list-none text-sm font-semibold text-slate-200 [&::-webkit-details-marker]:hidden">
+                    Key deliverables
+                    <ChevronDown className="w-4 h-4 text-slate-400 transition-transform group-open/d:rotate-180" />
+                  </summary>
+                  <div className="space-y-2.5 pt-4">
                   {service.deliverables.map((item, itemIdx) => (
                     <div key={itemIdx} className="flex items-start gap-2 text-xs text-slate-400 leading-normal">
                       <div className="w-1.5 h-1.5 rounded-full bg-cyan-400 mt-1.5 flex-shrink-0" />
                       <span>{item}</span>
                     </div>
                   ))}
-                </div>
+                  </div>
+                </details>
               </div>
 
               {/* Action Button */}
@@ -217,19 +199,16 @@ const Services = () => {
                 <span>{service.ctaText}</span>
                 <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover/btn:translate-x-1" />
               </button>
-            </motion.div>
+            </div>
           ))}
         </div>
 
         {/* Tailored Scoping Banner */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="mt-14 rounded-2xl p-7 sm:p-9 bg-gradient-to-r from-cyan-950/40 via-blue-950/40 to-slate-900/40 border border-cyan-500/20 flex flex-col md:flex-row items-center justify-between gap-6 backdrop-blur-xl"
+        <div
+          className="mt-14 rounded-2xl p-7 sm:p-9 bg-[#0d1424] border border-white/10 flex flex-col md:flex-row items-center justify-between gap-6"
         >
           <div>
-            <span className="text-[11px] uppercase tracking-wider font-semibold text-cyan-400 px-2.5 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/20 inline-block mb-2">
+            <span className="text-xs font-semibold text-cyan-400 px-2.5 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/20 inline-block mb-2">
               Tailored Scoping &amp; Architecture
             </span>
             <h4 className="text-xl sm:text-2xl font-bold font-heading text-white">
@@ -241,11 +220,11 @@ const Services = () => {
           </div>
           <button
             onClick={scrollToContact}
-            className="flex-shrink-0 px-6 py-3 rounded-xl text-sm font-semibold text-white bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 shadow-[0_0_20px_rgba(6,182,212,0.3)] transition-all hover:scale-105"
+            className="flex-shrink-0 px-6 py-3 rounded-xl text-sm font-semibold text-slate-950 transition-all bg-cyan-400 hover:bg-cyan-300"
           >
             Let's Discuss Your Project
           </button>
-        </motion.div>
+        </div>
 
       </div>
     </section>

@@ -1,6 +1,6 @@
+import SectionHeading from "@/components/SectionHeading";
 import { useState, useMemo } from "react";
 import { Calculator, MessageCircle, Send, Check, Sparkles, Smartphone, Layers, CheckCircle2 } from "lucide-react";
-import { motion } from "framer-motion";
 import { useLanguage } from "@/context/LanguageContext";
 
 const Estimator = () => {
@@ -212,23 +212,13 @@ const Estimator = () => {
   }, [selectedArch, selectedPlatform, calculation]);
 
   return (
-    <section id="estimator" className="py-24 relative bg-transparent border-t border-white/[0.06]">
-      {/* Background glow */}
-      <div className="absolute top-1/2 right-10 w-[500px] h-[500px] bg-cyan-600/10 rounded-full blur-[160px] pointer-events-none" />
+    <section id="estimator" className="py-16 lg:py-24 relative bg-transparent border-t border-white/[0.06]">
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold tracking-widest uppercase border border-cyan-500/30 bg-cyan-500/5 text-cyan-400 mb-4">
-            {t.estimator.badge}
-          </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-heading text-white tracking-tight mb-4">
-            {t.estimator.title}
-          </h2>
-          <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
-            {t.estimator.subtitle}
-          </p>
+        <div className="mb-10 lg:mb-14">
+          <SectionHeading title={t.estimator.title} subtitle={t.estimator.subtitle} />
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -238,7 +228,7 @@ const Estimator = () => {
             
             {/* Step 1: Architecture */}
             <div>
-              <div className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-cyan-400 mb-4 font-heading">
+              <div className="flex items-center gap-2 text-sm font-bold text-cyan-400 mb-4 font-heading">
                 <span className="w-5 h-5 rounded-full bg-cyan-500/20 flex items-center justify-center text-xs text-cyan-300">1</span>
                 <span>Select App Architecture</span>
               </div>
@@ -248,10 +238,10 @@ const Estimator = () => {
                     key={arch.id}
                     onClick={() => setSelectedArch(arch.id)}
                     className={`text-left p-4 rounded-xl border transition-all duration-200 ${
-                      selectedArch === arch.id
-                        ? "bg-cyan-500/10 border-cyan-500/60 shadow-[0_0_20px_rgba(6,182,212,0.15)]"
-                        : "bg-[#0c1222]/60 border-white/[0.08] hover:border-white/20"
-                    }`}
+                selectedArch === arch.id
+                ? "bg-cyan-500/10 border-cyan-500/60"
+                : "bg-[#0d1424] border-white/[0.08] hover:border-white/20"
+                }`}
                   >
                     <div className="font-bold font-heading text-sm text-white mb-1 flex items-center justify-between">
                       <span>{arch.name}</span>
@@ -265,7 +255,7 @@ const Estimator = () => {
 
             {/* Step 2: Target Platform */}
             <div>
-              <div className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-cyan-400 mb-4 font-heading">
+              <div className="flex items-center gap-2 text-sm font-bold text-cyan-400 mb-4 font-heading">
                 <span className="w-5 h-5 rounded-full bg-cyan-500/20 flex items-center justify-center text-xs text-cyan-300">2</span>
                 <span>Target Platforms</span>
               </div>
@@ -275,10 +265,10 @@ const Estimator = () => {
                     key={plat.id}
                     onClick={() => setSelectedPlatform(plat.id)}
                     className={`text-left p-4 rounded-xl border transition-all duration-200 ${
-                      selectedPlatform === plat.id
-                        ? "bg-cyan-500/10 border-cyan-500/60 shadow-[0_0_20px_rgba(6,182,212,0.15)]"
-                        : "bg-[#0c1222]/60 border-white/[0.08] hover:border-white/20"
-                    }`}
+                selectedPlatform === plat.id
+                ? "bg-cyan-500/10 border-cyan-500/60"
+                : "bg-[#0d1424] border-white/[0.08] hover:border-white/20"
+                }`}
                   >
                     <div className="font-bold font-heading text-sm text-white mb-1 flex items-center justify-between">
                       <span>{plat.name}</span>
@@ -292,7 +282,7 @@ const Estimator = () => {
 
             {/* Step 3: Features */}
             <div>
-              <div className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-cyan-400 mb-4 font-heading">
+              <div className="flex items-center gap-2 text-sm font-bold text-cyan-400 mb-4 font-heading">
                 <span className="w-5 h-5 rounded-full bg-cyan-500/20 flex items-center justify-center text-xs text-cyan-300">3</span>
                 <span>Add Desired Features</span>
               </div>
@@ -304,23 +294,23 @@ const Estimator = () => {
                       key={feat.id}
                       onClick={() => toggleFeature(feat.id)}
                       className={`text-left p-3.5 rounded-xl border transition-all duration-200 flex items-start gap-3 ${
-                        isChecked
-                          ? "bg-cyan-500/10 border-cyan-500/50"
-                          : "bg-[#0c1222]/60 border-white/[0.08] hover:border-white/20"
-                      }`}
+                isChecked
+                ? "bg-cyan-500/10 border-cyan-500/50"
+                : "bg-[#0d1424] border-white/[0.08] hover:border-white/20"
+                }`}
                     >
                       <div
                         className={`w-4 h-4 rounded mt-0.5 flex items-center justify-center border transition-colors ${
-                          isChecked
-                            ? "bg-cyan-500 border-cyan-500 text-white"
-                            : "border-slate-600 bg-slate-900"
-                        }`}
+                isChecked
+                ? "bg-cyan-500 border-cyan-500 text-white"
+                : "border-slate-600 bg-slate-900"
+                }`}
                       >
                         {isChecked && <Check className="w-3 h-3 stroke-[3]" />}
                       </div>
                       <div>
                         <div className="font-semibold text-xs text-white leading-tight">{feat.name}</div>
-                        <div className="text-[11px] text-slate-400 mt-0.5 leading-normal">{feat.desc}</div>
+                        <div className="text-xs text-slate-400 mt-0.5 leading-normal">{feat.desc}</div>
                       </div>
                     </button>
                   );
@@ -330,7 +320,7 @@ const Estimator = () => {
 
             {/* Step 4: Design Readiness */}
             <div>
-              <div className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-cyan-400 mb-4 font-heading">
+              <div className="flex items-center gap-2 text-sm font-bold text-cyan-400 mb-4 font-heading">
                 <span className="w-5 h-5 rounded-full bg-cyan-500/20 flex items-center justify-center text-xs text-cyan-300">4</span>
                 <span>Design Readiness</span>
               </div>
@@ -340,10 +330,10 @@ const Estimator = () => {
                     key={ds.id}
                     onClick={() => setSelectedDesign(ds.id)}
                     className={`text-left p-4 rounded-xl border transition-all duration-200 ${
-                      selectedDesign === ds.id
-                        ? "bg-cyan-500/10 border-cyan-500/60 shadow-[0_0_20px_rgba(6,182,212,0.15)]"
-                        : "bg-[#0c1222]/60 border-white/[0.08] hover:border-white/20"
-                    }`}
+                selectedDesign === ds.id
+                ? "bg-cyan-500/10 border-cyan-500/60"
+                : "bg-[#0d1424] border-white/[0.08] hover:border-white/20"
+                }`}
                   >
                     <div className="font-bold font-heading text-sm text-white mb-1 flex items-center justify-between">
                       <span>{ds.name}</span>
@@ -359,17 +349,16 @@ const Estimator = () => {
 
           {/* Sticky Summary Card (4 cols) */}
           <div className="lg:col-span-4 sticky top-28">
-            <div className="p-7 rounded-2xl bg-[#0c1222] border border-cyan-500/30 shadow-[0_20px_50px_rgba(0,0,0,0.7)] backdrop-blur-xl relative overflow-hidden">
-              <div className="absolute top-0 right-0 w-32 h-32 bg-cyan-500/10 rounded-full blur-2xl" />
+            <div className="p-7 rounded-2xl bg-[#0d1424] border border-cyan-500/30 relative overflow-hidden">
 
-              <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/30 text-[10px] font-bold uppercase tracking-wider text-cyan-300 mb-6">
+              <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/30 text-xs font-bold text-cyan-300 mb-6">
                 <Sparkles className="w-3 h-3 text-cyan-400" />
                 <span>{t.estimator.realTime}</span>
               </div>
 
               {/* Price Display */}
               <div className="mb-6">
-                <div className="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">
+                <div className="text-xs font-semibold text-slate-400 mb-1">
                   {t.estimator.investment}
                 </div>
                 <div className="text-4xl sm:text-5xl font-extrabold font-heading text-white tracking-tight">
@@ -382,13 +371,13 @@ const Estimator = () => {
 
               {/* Timeline Display */}
               <div className="mb-6 pb-6 border-b border-white/[0.08]">
-                <div className="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1">
+                <div className="text-xs font-semibold text-slate-400 mb-1">
                   {t.estimator.timeline}
                 </div>
                 <div className="text-2xl font-bold font-heading text-cyan-400">
                   {calculation.weeksMin} to {calculation.weeksMax} Weeks
                 </div>
-                <div className="text-xs text-slate-500 mt-0.5">
+                <div className="text-xs text-slate-400 mt-0.5">
                   Includes TestFlight beta &amp; store publishing
                 </div>
               </div>
@@ -415,7 +404,7 @@ const Estimator = () => {
                   href={`https://wa.me/923346664252?text=${whatsappMessage}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full py-3.5 px-4 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 shadow-[0_0_20px_rgba(16,185,129,0.3)] transition-all flex items-center justify-center gap-2"
+                  className="w-full py-3.5 px-4 rounded-xl text-xs font-bold text-slate-950 transition-all flex items-center justify-center gap-2 bg-emerald-400 hover:bg-emerald-300"
                 >
                   <MessageCircle className="w-4 h-4" />
                   <span>{t.estimator.discussWhatsApp}</span>

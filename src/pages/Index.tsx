@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import Hero from "@/components/Hero";
-import TrustTicker from "@/components/TrustTicker";
+import GameDevelopment from "@/components/GameDevelopment";
 import Services from "@/components/Services";
 import WhyMe from "@/components/WhyMe";
 import CodeVelocity from "@/components/CodeVelocity";
@@ -23,11 +23,12 @@ const Index = () => {
     const handleScroll = () => {
       const sections = [
         "hero",
-        "about",
+        "projects",
+        "game-development",
         "services",
+        "about",
         "why-me",
         "blueprints",
-        "projects",
         "estimator",
         "pricing",
         "experience",
@@ -64,13 +65,13 @@ const Index = () => {
   return (
     <div className="scroll-smooth bg-transparent text-slate-100 min-h-screen relative selection:bg-cyan-500/30 selection:text-cyan-200">
       <Hero />
-      <AboutSpecialist />
-      <TrustTicker />
+      <Projects />
+      <GameDevelopment />
       <Services />
+      <AboutSpecialist />
       <WhyMe />
       <CodeVelocity />
       <Blueprints />
-      <Projects />
       <Estimator />
       <PricingProcess />
       <EngineeringJourney />

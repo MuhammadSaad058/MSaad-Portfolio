@@ -1,5 +1,5 @@
+import SectionHeading from "@/components/SectionHeading";
 import { Check, ArrowRight, ShieldCheck, Clock, Zap, MessageCircle } from "lucide-react";
-import { motion } from "framer-motion";
 import { useLanguage } from "@/context/LanguageContext";
 
 const PricingProcess = () => {
@@ -99,20 +99,12 @@ const PricingProcess = () => {
   ];
 
   return (
-    <section id="pricing" className="py-24 relative bg-transparent border-t border-white/[0.06]">
+    <section id="pricing" className="py-16 lg:py-24 relative bg-transparent border-t border-white/[0.06]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold tracking-widest uppercase border border-cyan-500/30 bg-cyan-500/5 text-cyan-400 mb-4">
-            {t.pricing.badge}
-          </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-heading text-white tracking-tight mb-4">
-            {t.pricing.title}
-          </h2>
-          <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
-            {t.pricing.subtitle}
-          </p>
+        <div className="mb-10 lg:mb-14">
+          <SectionHeading title={t.pricing.title} subtitle={t.pricing.subtitle} />
 
           {/* Quick Unblock Pill */}
           <div className="mt-6">
@@ -130,27 +122,23 @@ const PricingProcess = () => {
         {/* 3 Pricing Cards */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-24 items-stretch">
           {tiers.map((tier, idx) => (
-            <motion.div
+            <div
               key={idx}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: idx * 0.1 }}
               className={`rounded-2xl p-7 sm:p-8 flex flex-col justify-between relative transition-all duration-300 ${
                 tier.popular
-                  ? "bg-[#0d1628] border-2 border-cyan-500/80 shadow-[0_0_40px_rgba(6,182,212,0.2)] lg:-translate-y-2"
-                  : "bg-[#0c1222]/80 border border-white/[0.08] hover:border-white/20"
-              }`}
+                ? "bg-[#0d1424] border border-cyan-400 lg:-translate-y-2"
+                : "bg-[#0d1424] border border-white/[0.08] hover:border-white/20"
+                }`}
             >
               {tier.popular && (
-                <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 px-3.5 py-1 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-gradient-to-r from-cyan-500 to-blue-600 text-white shadow-[0_0_15px_rgba(6,182,212,0.5)]">
+                <div className="whitespace-nowrap absolute -top-3.5 left-1/2 -translate-x-1/2 px-3.5 py-1 rounded-full text-xs font-extrabold text-slate-950 bg-cyan-400 hover:bg-cyan-300">
                   {tier.badge}
                 </div>
               )}
 
               <div>
                 {!tier.popular && (
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 px-2.5 py-1 rounded-md bg-white/[0.03] border border-white/[0.06] inline-block mb-3">
+                  <span className="text-xs font-bold text-slate-400 px-2.5 py-1 rounded-md bg-white/[0.03] border border-white/[0.06] inline-block mb-3">
                     {tier.badge}
                   </span>
                 )}
@@ -164,7 +152,7 @@ const PricingProcess = () => {
 
                 {/* Price block */}
                 <div className="mb-6 pb-6 border-b border-white/[0.08]">
-                  <div className="text-[11px] text-slate-500 uppercase tracking-wider font-semibold">
+                  <div className="text-xs text-slate-400 font-semibold">
                     {tier.priceSub}
                   </div>
                   <div className="text-4xl font-extrabold font-heading text-white tracking-tight mt-0.5">
@@ -178,7 +166,7 @@ const PricingProcess = () => {
 
                 {/* Features List */}
                 <div className="space-y-3 mb-8">
-                  <div className="text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                  <div className="text-xs font-semibold text-slate-300 mb-2">
                     What's Included:
                   </div>
                   {tier.features.map((feat, fIdx) => (
@@ -196,26 +184,26 @@ const PricingProcess = () => {
               <button
                 onClick={scrollToContact}
                 className={`w-full py-3.5 px-4 rounded-xl text-xs font-bold transition-all duration-200 flex items-center justify-center gap-1.5 ${
-                  tier.popular
-                    ? "bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white shadow-[0_0_20px_rgba(6,182,212,0.3)] hover:scale-[1.02]"
-                    : "bg-white/[0.04] hover:bg-cyan-500 hover:text-white text-slate-200 border border-white/10 hover:border-cyan-500"
+                tier.popular
+                ? "text-slate-950 bg-cyan-400 hover:bg-cyan-300"
+                : "bg-white/[0.04] hover:bg-cyan-500 hover:text-white text-slate-200 border border-white/10 hover:border-cyan-500"
                 }`}
               >
                 <span>{tier.ctaText}</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
-            </motion.div>
+            </div>
           ))}
         </div>
 
         {/* ── 4-Step Engagement Process ── */}
         <div className="pt-16 border-t border-white/[0.08]">
-          <div className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-xs font-bold uppercase tracking-widest text-cyan-400 mb-2 block">
+          <div className="max-w-3xl mb-10">
+            <span className="text-xs font-bold text-cyan-400 mb-2 block">
               Execution Roadmap
             </span>
             <h3 className="text-2xl sm:text-3xl font-bold font-heading text-white">
-              HOW WE WORK TOGETHER (4 STEPS)
+              How we work together
             </h3>
             <p className="text-slate-400 text-sm mt-2">
               From our first scoping conversation to official App Store deployment in 30 days.
@@ -224,13 +212,9 @@ const PricingProcess = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {processSteps.map((step, idx) => (
-              <motion.div
+              <div
                 key={idx}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: idx * 0.1 }}
-                className="p-6 rounded-2xl bg-[#0c1222]/50 border border-white/[0.06] hover:border-cyan-500/30 transition-all duration-300 relative group"
+                className="p-6 rounded-2xl bg-[#0d1424] border border-white/[0.06] hover:border-cyan-500/30 transition-all duration-300 relative group"
               >
                 <div className="text-4xl font-extrabold font-heading text-white/10 group-hover:text-cyan-500/20 transition-colors mb-4">
                   {step.step}
@@ -241,7 +225,7 @@ const PricingProcess = () => {
                 <p className="text-xs text-slate-400 leading-relaxed">
                   {step.desc}
                 </p>
-              </motion.div>
+              </div>
             ))}
           </div>
         </div>
