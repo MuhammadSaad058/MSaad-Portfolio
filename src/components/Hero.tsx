@@ -2,10 +2,10 @@ import { ArrowRight, Download } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { trackEvent } from "@/lib/analytics";
 
-/** Keeps "Full-Stack" and "AI Developer" whole when the headline wraps. */
+/** Stops "Full-Stack" from breaking at its hyphen when the headline wraps. */
 const keepTogether = (text: string) =>
-  text.split(/(Full-Stack|AI Developer)/).map((part, i) =>
-    part === "Full-Stack" || part === "AI Developer" ? (
+  text.split(/(Full-Stack)/).map((part, i) =>
+    part === "Full-Stack" ? (
       <span key={i} className="whitespace-nowrap">
         {part}
       </span>
@@ -74,7 +74,7 @@ const Hero = () => {
               src="/profile-portrait.webp"
               srcSet="/profile-portrait-480.webp 480w, /profile-portrait.webp 760w"
               sizes="(min-width: 1024px) 480px, 92vw"
-              alt="Muhammad Saad, full-stack AI developer"
+              alt="Muhammad Saad, full-stack developer"
               width={760}
               height={1013}
               fetchPriority="high"

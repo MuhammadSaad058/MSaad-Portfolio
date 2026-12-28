@@ -141,8 +141,8 @@ const translations: Record<LanguageCode, Translations> = {
     },
     hero: {
       badge: "Available for new projects",
-      headlinePart1: "Full-Stack AI Developer",
-      headlinePart2: "AI chatbots, business websites, mobile apps and games.",
+      headlinePart1: "Full-Stack Developer",
+      headlinePart2: "Apps, websites and AI solutions.",
       subheadline:
         "I help businesses and startups turn an idea into a working product. You work directly with me from the first call to launch: design, development, AI features, cloud backend and support.",
       exploreApps: "See my work",
@@ -303,7 +303,7 @@ const translations: Record<LanguageCode, Translations> = {
         ],
       },
       "propermech-pro": {
-        role: "Lead Mobile & AI Developer • Field Dispatch",
+        role: "Lead Mobile Developer • Field Dispatch",
         summary:
           "Professional mobile application for automotive technicians and workshops to manage daily schedules, accept dispatch jobs, track order parts, and generate repair reports via an AI Service Writer.",
         problem:
@@ -398,8 +398,8 @@ const translations: Record<LanguageCode, Translations> = {
     },
     hero: {
       badge: "Disponible pour de nouveaux projets",
-      headlinePart1: "Développeur Full-Stack & IA",
-      headlinePart2: "Chatbots IA, sites web, applications mobiles et jeux.",
+      headlinePart1: "Développeur Full-Stack",
+      headlinePart2: "Applications, sites web et solutions IA.",
       subheadline:
         "J'aide les entreprises et les startups à transformer une idée en produit fonctionnel. Vous travaillez directement avec moi, du premier appel au lancement : design, développement, fonctions IA, backend cloud et support.",
       exploreApps: "Voir mes projets",
@@ -560,7 +560,7 @@ const translations: Record<LanguageCode, Translations> = {
         ],
       },
       "propermech-pro": {
-        role: "Développeur Mobile & IA • Déploiement Terrain",
+        role: "Développeur Mobile Principal • Déploiement Terrain",
         summary:
           "Application professionnelle pour mécaniciens et ateliers gérant les tournées quotidiennes, les pièces détachées et les devis assistés par IA.",
         problem:
@@ -655,8 +655,8 @@ const translations: Record<LanguageCode, Translations> = {
     },
     hero: {
       badge: "Disponible para nuevos proyectos",
-      headlinePart1: "Desarrollador Full-Stack e IA",
-      headlinePart2: "Chatbots con IA, sitios web, apps móviles y juegos.",
+      headlinePart1: "Desarrollador Full-Stack",
+      headlinePart2: "Apps, sitios web y soluciones de IA.",
       subheadline:
         "Ayudo a empresas y startups a convertir una idea en un producto que funciona. Trabaja directamente conmigo desde la primera llamada hasta el lanzamiento: diseño, desarrollo, funciones de IA, backend en la nube y soporte.",
       exploreApps: "Ver mi trabajo",
@@ -817,7 +817,7 @@ const translations: Record<LanguageCode, Translations> = {
         ],
       },
       "propermech-pro": {
-        role: "Desarrollador Mobile e IA • Asignación de Servicios",
+        role: "Desarrollador Mobile Principal • Asignación de Servicios",
         summary:
           "App profesional para técnicos automotrices que optimiza turnos, despachos de trabajo, control de inventario y presupuestos con IA.",
         problem:
@@ -912,8 +912,8 @@ const translations: Record<LanguageCode, Translations> = {
     },
     hero: {
       badge: "Disponível para novos projetos",
-      headlinePart1: "Desenvolvedor Full-Stack e IA",
-      headlinePart2: "Chatbots com IA, sites, aplicativos móveis e jogos.",
+      headlinePart1: "Desenvolvedor Full-Stack",
+      headlinePart2: "Aplicativos, sites e soluções de IA.",
       subheadline:
         "Ajudo empresas e startups a transformar uma ideia em um produto que funciona. Você trabalha diretamente comigo da primeira conversa ao lançamento: design, desenvolvimento, recursos de IA, backend na nuvem e suporte.",
       exploreApps: "Ver meu trabalho",
@@ -1074,7 +1074,7 @@ const translations: Record<LanguageCode, Translations> = {
         ],
       },
       "propermech-pro": {
-        role: "Desenvolvedor Mobile e IA • Gestão de Campo",
+        role: "Desenvolvedor Mobile Principal • Gestão de Campo",
         summary:
           "Aplicativo profissional para mecânicos e oficinas gerenciarem despachos de serviços, cotação de peças e relatórios gerados por IA.",
         problem:
@@ -1169,8 +1169,8 @@ const translations: Record<LanguageCode, Translations> = {
     },
     hero: {
       badge: "现可承接新项目",
-      headlinePart1: "全栈 AI 开发工程师",
-      headlinePart2: "AI 聊天机器人、企业网站、移动应用与游戏。",
+      headlinePart1: "全栈开发工程师",
+      headlinePart2: "应用、网站与 AI 解决方案。",
       subheadline:
         "我帮助企业和初创团队把想法变成可用的产品。从首次沟通到上线，您直接与我合作：设计、开发、AI 功能、云端后端与后续支持。",
       exploreApps: "查看作品",
@@ -1331,7 +1331,7 @@ const translations: Record<LanguageCode, Translations> = {
         ],
       },
       "propermech-pro": {
-        role: "核心移动与 AI 算法工程师 • 现场派工系统",
+        role: "核心移动开发工程师 • 现场派工系统",
         summary:
           "面向汽修技师与大型工坊打造的调度生产力应用，涵盖排班接单、配件库存联动与基于 Firebase Cloud 的 AI 智能维保定损系统。",
         problem:

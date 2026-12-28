@@ -41,9 +41,9 @@ const person = {
   familyName: "Saad",
   url: `${SITE_URL}/`,
   image: `${SITE_URL}/ProfilePic.webp`,
-  jobTitle: "Full-Stack AI Developer",
+  jobTitle: "Full-Stack Developer",
   description:
-    "Full-stack AI developer for business websites, AI chatbots, mobile apps, web apps and games.",
+    "Full-stack developer for mobile apps, business websites, web apps, AI chatbots and games.",
   email: "mailto:msaadi252gb@gmail.com",
   telephone: "+923346664252",
   address: { "@type": "PostalAddress", addressLocality: "Islamabad", addressCountry: "PK" },
@@ -87,14 +87,14 @@ const appSchema = (p: ProjectItem) => ({
 });
 
 const homeSeo: PageSeo = {
-  title: "Full-Stack AI Developer for Apps & Websites | Muhammad Saad",
+  title: "Full-Stack Developer | Apps, Websites & AI Solutions | Muhammad Saad",
   description:
-    "Hire Muhammad Saad to build your AI chatbot, business website, mobile app or game. See 10 live apps, services and pricing, and chat directly on WhatsApp.",
+    "Hire full-stack developer Muhammad Saad for mobile apps, websites, AI solutions or games. See 10 live apps, services and pricing, and chat directly on WhatsApp.",
   canonical: `${SITE_URL}/`,
   robots: INDEXABLE,
   ogType: "profile",
   image: `${SITE_URL}/og/home.jpg`,
-  imageAlt: "Muhammad Saad, full-stack AI developer",
+  imageAlt: "Muhammad Saad, full-stack developer",
   jsonLd: [
     {
       "@context": "https://schema.org",
@@ -113,7 +113,7 @@ const homeSeo: PageSeo = {
           "@type": "ProfilePage",
           "@id": `${SITE_URL}/#webpage`,
           url: `${SITE_URL}/`,
-          name: "Muhammad Saad | Full-Stack AI Developer",
+          name: "Muhammad Saad | Full-Stack Developer",
           dateModified: LAST_MODIFIED,
           isPartOf: { "@id": WEBSITE_ID },
           mainEntity: { "@id": PERSON_ID },

@@ -28,7 +28,7 @@ const Footer = () => {
               Muhammad Saad
             </span>
             <p className="text-sm text-white/70 max-w-sm leading-relaxed">
-              Full-stack AI developer for business websites, AI chatbots, mobile apps, web apps and games.
+              Full-stack developer for mobile apps, business websites, web apps, AI chatbots and games.
             </p>
             <div className="flex items-center gap-3 pt-2">
               <a

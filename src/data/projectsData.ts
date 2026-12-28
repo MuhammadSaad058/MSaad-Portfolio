@@ -192,7 +192,7 @@ export const projectsData: ProjectItem[] = [
   {
     id: "propermech-pro",
     title: "ProperMech Pro",
-    roleSubtitle: "Lead Mobile & AI Developer • Field Technician Dispatch",
+    roleSubtitle: "Lead Mobile Developer • Field Technician Dispatch",
     category: "mobileApp",
     badgeType: "Mobile App",
     liveStoreType: "googlePlay",
