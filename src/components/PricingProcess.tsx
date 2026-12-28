@@ -75,29 +75,6 @@ const PricingProcess = () => {
     },
   ];
 
-  const processSteps = [
-    {
-      step: "01",
-      title: "Scoping & Architecture Blueprint",
-      desc: "We discuss your project goals, user personas, and target platforms (iOS & Android). I provide a comprehensive breakdown of technical architecture, recommended stack, and fixed milestone budget.",
-    },
-    {
-      step: "02",
-      title: "Fixed Milestone Proposal",
-      desc: "Clear agreement with zero surprises. You get a transparent scope of work, timeline commitments, and milestone-based invoicing where you only release payments when deliverables pass testing.",
-    },
-    {
-      step: "03",
-      title: "Agile Sprints & Weekly TestFlight Builds",
-      desc: "I convert Figma screens into modular TypeScript code. Every week you receive fresh interactive test builds on TestFlight & Google Play Internal to test on your own physical devices.",
-    },
-    {
-      step: "04",
-      title: "Store Approval & Full IP Handover",
-      desc: "I manage Apple App Store & Google Play Store submission until official approval is secured. You receive 100% of the repository, credentials, and documentation with 14-day warranty.",
-    },
-  ];
-
   return (
     <section id="pricing" className="py-16 lg:py-24 relative bg-transparent border-t border-white/[0.06]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -120,7 +97,7 @@ const PricingProcess = () => {
         </div>
 
         {/* 3 Pricing Cards */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-24 items-stretch">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
           {tiers.map((tier, idx) => (
             <div
               key={idx}
@@ -194,40 +171,6 @@ const PricingProcess = () => {
               </button>
             </div>
           ))}
-        </div>
-
-        {/* ── 4-Step Engagement Process ── */}
-        <div className="pt-16 border-t border-white/[0.08]">
-          <div className="max-w-3xl mb-10">
-            <span className="text-xs font-bold text-cyan-400 mb-2 block">
-              Execution Roadmap
-            </span>
-            <h3 className="text-2xl sm:text-3xl font-bold font-heading text-white">
-              How we work together
-            </h3>
-            <p className="text-slate-400 text-sm mt-2">
-              From our first scoping conversation to official App Store deployment in 30 days.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {processSteps.map((step, idx) => (
-              <div
-                key={idx}
-                className="p-6 rounded-2xl bg-[#0d1424] border border-white/[0.06] hover:border-cyan-500/30 transition-all duration-300 relative group"
-              >
-                <div className="text-4xl font-extrabold font-heading text-white/10 group-hover:text-cyan-500/20 transition-colors mb-4">
-                  {step.step}
-                </div>
-                <h4 className="text-base font-bold font-heading text-white mb-2 group-hover:text-cyan-300 transition-colors">
-                  {step.title}
-                </h4>
-                <p className="text-xs text-slate-400 leading-relaxed">
-                  {step.desc}
-                </p>
-              </div>
-            ))}
-          </div>
         </div>
 
       </div>

@@ -1,5 +1,5 @@
 import SectionHeading from "@/components/SectionHeading";
-import { Smartphone, Zap, Database, Rocket, LayoutDashboard, Wrench, CheckCircle2, ArrowRight, ChevronDown } from "lucide-react";
+import { Smartphone, Zap, Database, Rocket, LayoutDashboard, Wrench, ArrowRight, ChevronDown } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 
 const Services = () => {
@@ -10,13 +10,6 @@ const Services = () => {
       section.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   };
-
-  const valueProps = [
-    "60fps Native Fluidity",
-    "Guaranteed 2-4 Wk Sprints",
-    "100% IP & Source Ownership",
-    "Direct Senior Engineer Access",
-  ];
 
   const services = [
     {
@@ -132,18 +125,6 @@ const Services = () => {
         <div className="mb-10 lg:mb-14">
           <SectionHeading title={t.services.title} subtitle={t.services.subtitle} />
 
-          {/* Value Props Bar */}
-          <div className="flex flex-wrap gap-3 mt-8">
-            {valueProps.map((prop, idx) => (
-              <div
-                key={idx}
-                className="flex items-center gap-1.5 text-xs font-semibold text-slate-300 bg-white/[0.03] border border-white/[0.06] px-3 py-1.5 rounded-full"
-              >
-                <CheckCircle2 className="w-3.5 h-3.5 text-cyan-400" />
-                <span>{prop}</span>
-              </div>
-            ))}
-          </div>
         </div>
 
         {/* 6 Services Grid */}
@@ -201,29 +182,6 @@ const Services = () => {
               </button>
             </div>
           ))}
-        </div>
-
-        {/* Tailored Scoping Banner */}
-        <div
-          className="mt-14 rounded-2xl p-7 sm:p-9 bg-[#0d1424] border border-white/10 flex flex-col md:flex-row items-center justify-between gap-6"
-        >
-          <div>
-            <span className="text-xs font-semibold text-cyan-400 px-2.5 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/20 inline-block mb-2">
-              Tailored Scoping &amp; Architecture
-            </span>
-            <h4 className="text-xl sm:text-2xl font-bold font-heading text-white">
-              Not sure which architecture suits your project?
-            </h4>
-            <p className="text-slate-400 text-sm max-w-2xl mt-1.5">
-              Let's discuss your timeline, features, and target platforms. I'll outline the optimal stack, MVP sprint milestones, and fixed pricing with zero obligation.
-            </p>
-          </div>
-          <button
-            onClick={scrollToContact}
-            className="flex-shrink-0 px-6 py-3 rounded-xl text-sm font-semibold text-slate-950 transition-all bg-cyan-400 hover:bg-cyan-300"
-          >
-            Let's Discuss Your Project
-          </button>
         </div>
 
       </div>

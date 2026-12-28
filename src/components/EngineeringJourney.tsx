@@ -159,15 +159,6 @@ const EngineeringJourney = () => {
                 </div>
               ))}
 
-              {/* Continuous Mastery Card */}
-              <div className="p-6 rounded-2xl bg-[#0d1424] border border-white/10">
-                <h5 className="text-sm font-bold font-heading text-white mb-1.5">
-                  Continuous Engineering Mastery
-                </h5>
-                <p className="text-xs text-slate-400 leading-relaxed">
-                  Active practitioner of the latest mobile paradigms — React Native Architecture, Hermes engine tuning, Agora WebRTC SFU scaling, and App Store privacy requirements.
-                </p>
-              </div>
             </div>
           </div>
 

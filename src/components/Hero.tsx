@@ -1,5 +1,6 @@
-import { ArrowRight, Calculator } from "lucide-react";
+import { ArrowRight, Download } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import { trackEvent } from "@/lib/analytics";
 
 /** Stops "Full-Stack" from breaking at its hyphen on narrow screens. */
 const keepTogether = (text: string) =>
@@ -58,11 +59,13 @@ const Hero = () => {
                 <ArrowRight className="w-4 h-4" />
               </a>
               <a
-                href="#estimator"
+                href="/Muhammad_Saad_CV.pdf"
+                download
+                onClick={() => trackEvent("resume_download", { source: "hero" })}
                 className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl font-semibold text-sm text-slate-100 border border-white/20 hover:border-white/40 hover:bg-white/[0.04] transition-colors"
               >
-                <Calculator className="w-4 h-4 text-cyan-300" />
-                <span>{t.hero.estimateCost}</span>
+                <Download className="w-4 h-4 text-cyan-300" />
+                <span>{t.about.downloadResume}</span>
               </a>
             </div>
           </div>

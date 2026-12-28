@@ -1,12 +1,7 @@
 import { useEffect, useState } from "react";
 import Hero from "@/components/Hero";
-import GameDevelopment from "@/components/GameDevelopment";
 import Services from "@/components/Services";
-import WhyMe from "@/components/WhyMe";
-import CodeVelocity from "@/components/CodeVelocity";
-import Blueprints from "@/components/Blueprints";
 import Projects from "@/components/Projects";
-import Estimator from "@/components/Estimator";
 import PricingProcess from "@/components/PricingProcess";
 import AboutSpecialist from "@/components/AboutSpecialist";
 import EngineeringJourney from "@/components/EngineeringJourney";
@@ -24,12 +19,8 @@ const Index = () => {
       const sections = [
         "hero",
         "projects",
-        "game-development",
         "services",
         "about",
-        "why-me",
-        "blueprints",
-        "estimator",
         "pricing",
         "experience",
         "reviews",
@@ -66,13 +57,8 @@ const Index = () => {
     <div className="scroll-smooth bg-transparent text-slate-100 min-h-screen relative selection:bg-cyan-500/30 selection:text-cyan-200">
       <Hero />
       <Projects />
-      <GameDevelopment />
       <Services />
       <AboutSpecialist />
-      <WhyMe />
-      <CodeVelocity />
-      <Blueprints />
-      <Estimator />
       <PricingProcess />
       <EngineeringJourney />
       <Reviews />

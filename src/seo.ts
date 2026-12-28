@@ -42,7 +42,7 @@ const person = {
   image: `${SITE_URL}/ProfilePic.webp`,
   jobTitle: "Software Engineer & Full-Stack Developer",
   description:
-    "Software engineer and full-stack developer building web apps, React Native and Flutter mobile apps, and mobile games.",
+    "Software engineer and full-stack developer building web apps, React Native and Flutter mobile apps, and cloud backends.",
   email: "mailto:msaadi252gb@gmail.com",
   telephone: "+923346664252",
   address: { "@type": "PostalAddress", addressLocality: "Islamabad", addressCountry: "PK" },
@@ -53,7 +53,6 @@ const person = {
     "Software Engineering",
     "Full-Stack Web Development",
     "Mobile App Development",
-    "Mobile Game Development",
     "React.js",
     "Next.js",
     "React Native",
@@ -62,6 +61,7 @@ const person = {
     "Firebase",
     "Supabase",
     "Agora WebRTC",
+    "Game Development",
   ],
 };
 
@@ -82,7 +82,7 @@ const appSchema = (p: ProjectItem) => ({
 const homeSeo: PageSeo = {
   title: "Muhammad Saad | Full-Stack, React Native & Flutter Developer",
   description:
-    "Muhammad Saad is a software engineer in Pakistan building web apps, React Native and Flutter mobile apps, and mobile games. See 10 live apps and case studies.",
+    "Muhammad Saad is a software engineer in Pakistan building web apps, React Native and Flutter mobile apps, and cloud backends. See 10 live apps with case studies.",
   canonical: `${SITE_URL}/`,
   robots: INDEXABLE,
   ogType: "profile",
@@ -113,7 +113,7 @@ const homeSeo: PageSeo = {
         },
         {
           "@type": "ItemList",
-          name: "Mobile apps and games by Muhammad Saad",
+          name: "Mobile apps by Muhammad Saad",
           itemListElement: projectsData.map((p, i) => ({
             "@type": "ListItem",
             position: i + 1,

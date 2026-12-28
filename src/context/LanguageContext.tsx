@@ -29,9 +29,8 @@ export interface Translations {
   nav: {
     home: string;
     services: string;
-    blueprints: string;
+    experience: string;
     projects: string;
-    estimator: string;
     pricing: string;
     about: string;
     faq: string;
@@ -47,7 +46,6 @@ export interface Translations {
     headlinePart2: string;
     subheadline: string;
     exploreApps: string;
-    estimateCost: string;
     appsShipped: string;
     experience: string;
     clientRating: string;
@@ -60,11 +58,6 @@ export interface Translations {
     };
   };
   services: {
-    badge: string;
-    title: string;
-    subtitle: string;
-  };
-  whyMe: {
     badge: string;
     title: string;
     subtitle: string;
@@ -103,16 +96,6 @@ export interface Translations {
       viewPlayStore: string;
     };
   };
-  estimator: {
-    badge: string;
-    title: string;
-    subtitle: string;
-    realTime: string;
-    investment: string;
-    timeline: string;
-    discussWhatsApp: string;
-    sendEmail: string;
-  };
   pricing: {
     badge: string;
     title: string;
@@ -146,9 +129,8 @@ const translations: Record<LanguageCode, Translations> = {
     nav: {
       home: "Home",
       services: "Services",
-      blueprints: "Blueprints",
+      experience: "Experience",
       projects: "Projects",
-      estimator: "Estimator",
       pricing: "Pricing",
       about: "About",
       faq: "FAQ",
@@ -165,7 +147,6 @@ const translations: Record<LanguageCode, Translations> = {
       subheadline:
         "Designing and engineering end-to-end digital products — from high-performance web applications and dashboards (React.js, Next.js) to cross-platform mobile apps (React Native, Flutter) and scalable cloud backends with AI-assisted workflows.",
       exploreApps: "Explore Shipped Apps",
-      estimateCost: "Estimate Project Cost",
       appsShipped: "Production Products",
       experience: "Years Experience",
       clientRating: "Client Rating",
@@ -182,12 +163,6 @@ const translations: Record<LanguageCode, Translations> = {
       title: "What I build",
       subtitle:
         "Full-cycle mobile app and web engineering — from product architecture to App Store publishing. High-performance software designed to drive user retention, scalability, and startup success.",
-    },
-    whyMe: {
-      badge: "Competitive Advantage",
-      title: "Why clients choose to work with me",
-      subtitle:
-        "High-impact mobile software engineering combining pixel-perfect UI fidelity, 60fps performance, and enterprise-grade architecture that scales effortlessly.",
     },
     projects: {
       badge: "Shipped Products & Case Studies",
@@ -223,17 +198,6 @@ const translations: Record<LanguageCode, Translations> = {
         viewAppStore: "Apple App Store",
         viewPlayStore: "Google Play Store",
       },
-    },
-    estimator: {
-      badge: "Transparent Pricing & Scope",
-      title: "Estimate your project",
-      subtitle:
-        "Select your target architecture, desired hardware features, and design status to get an instant cost and timeline estimate for your custom mobile build.",
-      realTime: "Real-Time Estimate",
-      investment: "Estimated Investment",
-      timeline: "Estimated Timeline",
-      discussWhatsApp: "Discuss This Estimate on WhatsApp",
-      sendEmail: "Send Project Brief via Email",
     },
     pricing: {
       badge: "Engagement Models",
@@ -423,9 +387,8 @@ const translations: Record<LanguageCode, Translations> = {
     nav: {
       home: "Accueil",
       services: "Services",
-      blueprints: "Solutions",
+      experience: "Expérience",
       projects: "Projets",
-      estimator: "Estimateur",
       pricing: "Tarifs",
       about: "À Propos",
       faq: "FAQ",
@@ -442,7 +405,6 @@ const translations: Record<LanguageCode, Translations> = {
       subheadline:
         "Conception de produits numériques de bout en bout — applications web haute performance (React.js, Next.js), applications mobiles multiplateformes (React Native, Flutter) et architectures cloud évolutives avec intégrations IA.",
       exploreApps: "Découvrir les Projets",
-      estimateCost: "Estimer le Coût du Projet",
       appsShipped: "Produits en Production",
       experience: "Années d'Expérience",
       clientRating: "Avis Clients",
@@ -459,12 +421,6 @@ const translations: Record<LanguageCode, Translations> = {
       title: "Services d'ingénierie mobile",
       subtitle:
         "Développement mobile et web complet — de l'architecture logicielle à la publication sur les stores. Logiciels haute performance conçus pour maximiser l'engagement, la scalabilité et le succès des startups.",
-    },
-    whyMe: {
-      badge: "Pourquoi Me Choisir",
-      title: "Pourquoi travailler avec moi",
-      subtitle:
-        "Ingénierie mobile à fort impact alliant design soigné au pixel près, performances réactives à 60 fps et architecture cloud robuste qui évolue sans effort.",
     },
     projects: {
       badge: "Applications Livrées & Études de Cas",
@@ -500,17 +456,6 @@ const translations: Record<LanguageCode, Translations> = {
         viewAppStore: "Apple App Store",
         viewPlayStore: "Google Play Store",
       },
-    },
-    estimator: {
-      badge: "Devis Instantané & Périmètre",
-      title: "Estimateur de projet mobile",
-      subtitle:
-        "Sélectionnez votre architecture cible, les fonctionnalités matérielles souhaitées et l'état de votre design pour obtenir une estimation immédiate de budget et de calendrier.",
-      realTime: "Estimation en Temps Réel",
-      investment: "Investissement Estimé",
-      timeline: "Délai Estimé",
-      discussWhatsApp: "Discuter de ce Devis sur WhatsApp",
-      sendEmail: "Envoyer le Brief par Email",
     },
     pricing: {
       badge: "Modèles d'Engagement",
@@ -700,9 +645,8 @@ const translations: Record<LanguageCode, Translations> = {
     nav: {
       home: "Inicio",
       services: "Servicios",
-      blueprints: "Soluciones",
+      experience: "Experiencia",
       projects: "Proyectos",
-      estimator: "Calculadora",
       pricing: "Precios",
       about: "Sobre Mí",
       faq: "FAQ",
@@ -719,7 +663,6 @@ const translations: Record<LanguageCode, Translations> = {
       subheadline:
         "Diseño e ingeniería de productos digitales integrales — desde aplicaciones web y paneles de control (React.js, Next.js) hasta aplicaciones móviles multiplataforma (React Native, Flutter) e integraciones inteligentes de IA.",
       exploreApps: "Ver Proyectos Publicados",
-      estimateCost: "Calcular Coste del Proyecto",
       appsShipped: "Productos en Producción",
       experience: "Años de Experiencia",
       clientRating: "Calificación de Clientes",
@@ -736,12 +679,6 @@ const translations: Record<LanguageCode, Translations> = {
       title: "Servicios de desarrollo móvil",
       subtitle:
         "Desarrollo completo de aplicaciones móviles y web — desde la arquitectura del producto hasta el despliegue en App Store y Google Play. Software de alto rendimiento enfocado en la retención y el crecimiento de startups.",
-    },
-    whyMe: {
-      badge: "Ventaja Competitiva",
-      title: "Por qué trabajar conmigo",
-      subtitle:
-        "Ingeniería de software móvil de alto nivel que une diseño fiel al píxel, fluidez a 60 fps y arquitectura escalable para empresas.",
     },
     projects: {
       badge: "Productos Publicados y Estudios de Caso",
@@ -777,17 +714,6 @@ const translations: Record<LanguageCode, Translations> = {
         viewAppStore: "Apple App Store",
         viewPlayStore: "Google Play Store",
       },
-    },
-    estimator: {
-      badge: "Estimación Inmediata de Coste",
-      title: "Calculadora de proyecto móvil",
-      subtitle:
-        "Seleccione la arquitectura, los componentes de hardware requeridos y el estado de su diseño para obtener un cálculo inmediato de inversión y tiempo de entrega.",
-      realTime: "Estimación en Tiempo Real",
-      investment: "Inversión Estimada",
-      timeline: "Plazo Estimado",
-      discussWhatsApp: "Consultar esta Estimación por WhatsApp",
-      sendEmail: "Enviar Especificación por Email",
     },
     pricing: {
       badge: "Modelos de Contratación",
@@ -977,9 +903,8 @@ const translations: Record<LanguageCode, Translations> = {
     nav: {
       home: "Início",
       services: "Serviços",
-      blueprints: "Soluções",
+      experience: "Experiência",
       projects: "Projetos",
-      estimator: "Calculadora",
       pricing: "Preços",
       about: "Sobre",
       faq: "FAQ",
@@ -996,7 +921,6 @@ const translations: Record<LanguageCode, Translations> = {
       subheadline:
         "Desenvolvimento de ponta a ponta de produtos digitais — de aplicações web e dashboards de alta performance (React.js, Next.js) a aplicativos móveis multiplataforma (React Native, Flutter) e integrações inteligentes com IA.",
       exploreApps: "Ver Projetos Lançados",
-      estimateCost: "Calcular Custo do App",
       appsShipped: "Produtos em Produção",
       experience: "Anos de Experiência",
       clientRating: "Avaliação dos Clientes",
@@ -1013,12 +937,6 @@ const translations: Record<LanguageCode, Translations> = {
       title: "Serviços de engenharia mobile",
       subtitle:
         "Desenvolvimento mobile e web de ponta a ponta — da arquitetura à aprovação nas lojas. Software de alto padrão desenhado para retenção, escalabilidade e sucesso de startups.",
-    },
-    whyMe: {
-      badge: "Diferencial Competitivo",
-      title: "Por que trabalhar comigo",
-      subtitle:
-        "Engenharia mobile de alto impacto unindo acabamento impecável, desempenho fluido a 60 fps e infraestrutura em nuvem estável e escalável.",
     },
     projects: {
       badge: "Projetos Lançados e Estudos de Caso",
@@ -1054,17 +972,6 @@ const translations: Record<LanguageCode, Translations> = {
         viewAppStore: "Apple App Store",
         viewPlayStore: "Google Play Store",
       },
-    },
-    estimator: {
-      badge: "Estimativa Rápida de Orçamento",
-      title: "Calculadora de projeto mobile",
-      subtitle:
-        "Selecione a plataforma desejada, os recursos nativos e o status do design para obter uma estimativa transparente de investimento e cronograma.",
-      realTime: "Estimativa em Tempo Real",
-      investment: "Investimento Estimado",
-      timeline: "Prazo Estimado",
-      discussWhatsApp: "Conversar sobre a Estimativa no WhatsApp",
-      sendEmail: "Enviar Escopo por E-mail",
     },
     pricing: {
       badge: "Modelos de Contratação",
@@ -1254,9 +1161,8 @@ const translations: Record<LanguageCode, Translations> = {
     nav: {
       home: "首页",
       services: "业务范畴",
-      blueprints: "技术方案",
+      experience: "工作经历",
       projects: "实战案例",
-      estimator: "成本测算",
       pricing: "服务定价",
       about: "关于专家",
       faq: "常见问题",
@@ -1273,7 +1179,6 @@ const translations: Record<LanguageCode, Translations> = {
       subheadline:
         "专注于端到端数字化产品工程研发 — 从高并发 Web 应用与管理后台 (React.js, Next.js) 到跨端移动应用 (React Native, Flutter) 与前沿 AI 智能工作流，助力初创公司与企业实现业务突破。",
       exploreApps: "浏览已上线应用",
-      estimateCost: "在线测算项目成本",
       appsShipped: "已交付商业产品",
       experience: "专业软件工程年限",
       clientRating: "全平台客户五星好评",
@@ -1290,12 +1195,6 @@ const translations: Record<LanguageCode, Translations> = {
       title: "移动全栈专业技术服务",
       subtitle:
         "贯穿全生命周期的移动与 Web 端研发工程 — 从软件架构选型、代码编写到双端商店发布审核。用高性能代码驱动用户留存、高并发负载与初创商业成功。",
-    },
-    whyMe: {
-      badge: "独特竞争优势",
-      title: "为何选择与我深度合作",
-      subtitle:
-        "高标准工程实施，将像素级保真设计、60fps 满帧性能与可无缝扩展的企业级微服务云架构融为一体。",
     },
     projects: {
       badge: "交付产品与实战案例",
@@ -1331,17 +1230,6 @@ const translations: Record<LanguageCode, Translations> = {
         viewAppStore: "前往 Apple App Store",
         viewPlayStore: "前往 Google Play Store",
       },
-    },
-    estimator: {
-      badge: "透明成本与周期测算",
-      title: "移动项目即时成本测算器",
-      subtitle:
-        "选择您的技术栈架构、硬件集成需求及当前设计稿完成度，获取即时透明的工期与预算评估。",
-      realTime: "实时预算评估",
-      investment: "预估总研发投入",
-      timeline: "预估交付周期",
-      discussWhatsApp: "通过 WhatsApp 详聊方案细节",
-      sendEmail: "通过 Email 发送项目需求清单",
     },
     pricing: {
       badge: "合作模式",

@@ -10,10 +10,7 @@ const Footer = () => {
   const navLinks = [
     { label: "Home", href: "/#hero" },
     { label: "Services", href: "/#services" },
-    { label: "Blueprints", href: "/#blueprints" },
     { label: "Projects", href: "/#projects" },
-    { label: "Game development", href: "/#game-development" },
-    { label: "Estimator", href: "/#estimator" },
     { label: "Pricing", href: "/#pricing" },
     { label: "Experience", href: "/#experience" },
     { label: "FAQ", href: "/#faq" },

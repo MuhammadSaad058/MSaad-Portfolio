@@ -12,9 +12,9 @@ const facts = [
 const skillGroups = [
   { name: "Web", skills: ["React.js", "Next.js", "TypeScript", "Tailwind CSS", "HTML5 / CSS3", "Responsive UI"] },
   { name: "Mobile", skills: ["React Native", "Flutter", "Expo", "Reanimated 3", "React Navigation", "GoRouter"] },
-  { name: "Games", skills: ["Real-time multiplayer", "Reanimated 3", "Gesture Handler", "Supabase Realtime", "Leaderboards & progression"] },
   { name: "Backend & data", skills: ["Firebase Firestore", "Supabase", "Node.js REST APIs", "SQL / PostgreSQL", "MongoDB", "Agora WebRTC SFU"] },
   { name: "State & architecture", skills: ["Redux Toolkit", "Zustand", "Riverpod", "BLoC", "Context API", "TanStack Query"] },
+  { name: "Game development", skills: ["Real-time multiplayer", "Reanimated 3", "Gesture Handler", "Supabase Realtime", "Leaderboards & progression"] },
   { name: "Tools & release", skills: ["App Store Connect", "Google Play Console", "TestFlight & CI/CD", "Cursor", "Google Antigravity", "GitHub Copilot"] },
 ];
 
