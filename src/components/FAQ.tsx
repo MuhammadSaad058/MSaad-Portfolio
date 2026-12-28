@@ -33,7 +33,7 @@ const FAQ = () => {
   ];
 
   return (
-    <section id="faq" className="py-16 lg:py-24 relative bg-transparent border-t border-white/[0.06]">
+    <section id="faq" className="py-16 lg:py-24 relative bg-transparent border-t border-line">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Header */}
@@ -41,14 +41,14 @@ const FAQ = () => {
           <SectionHeading title={t.faq.title} subtitle={t.faq.subtitle} />
         </div>
 
-        <div className="divide-y divide-white/10 border-y border-white/10">
+        <div className="divide-y divide-line border-y border-line">
           {faqs.map((faq, idx) => (
             <details key={faq.q} open={idx === 0} className="group">
-              <summary className="flex items-center justify-between gap-4 py-5 cursor-pointer list-none text-base sm:text-lg font-semibold text-white hover:text-cyan-300 transition-colors [&::-webkit-details-marker]:hidden">
+              <summary className="flex items-center justify-between gap-4 py-5 cursor-pointer list-none text-base sm:text-lg font-semibold text-ink hover:text-brand transition-colors [&::-webkit-details-marker]:hidden">
                 {faq.q}
-                <ChevronDown className="w-5 h-5 shrink-0 text-slate-400 transition-transform group-open:rotate-180" />
+                <ChevronDown className="w-5 h-5 shrink-0 text-soft transition-transform group-open:rotate-180" />
               </summary>
-              <p className="pb-6 pr-8 text-slate-300 leading-relaxed">{faq.a}</p>
+              <p className="pb-6 pr-8 text-body leading-relaxed">{faq.a}</p>
             </details>
           ))}
         </div>

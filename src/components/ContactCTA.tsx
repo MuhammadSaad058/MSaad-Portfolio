@@ -1,6 +1,6 @@
 import SectionHeading from "@/components/SectionHeading";
 import { useState } from "react";
-import { MessageCircle, Mail, Phone, MapPin, Download, Send, CheckCircle2, ArrowRight, Sparkles, ChevronDown } from "lucide-react";
+import { MessageCircle, Mail, Phone, MapPin, Download, Send, CheckCircle2, ArrowRight, ChevronDown } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 
 const ContactCTA = () => {
@@ -60,7 +60,7 @@ const ContactCTA = () => {
   };
 
   return (
-    <section id="contact" className="py-16 lg:py-24 relative bg-transparent border-t border-white/[0.06]">
+    <section id="contact" className="py-16 lg:py-24 relative bg-mist border-t border-line">
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
@@ -73,12 +73,12 @@ const ContactCTA = () => {
           
           {/* Left Column: Direct channels (5 cols) */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="p-7 rounded-2xl bg-[#0d1424] border border-white/[0.08] space-y-6">
+            <div className="p-7 rounded-xl bg-white border border-line space-y-6">
               <div>
-                <h3 className="text-xl font-bold font-heading text-white mb-2">
+                <h3 className="text-xl font-bold font-heading text-ink mb-2">
                   Talk to me directly
                 </h3>
-                <p className="text-sm text-slate-400 leading-relaxed">
+                <p className="text-sm text-soft leading-relaxed">
                   You talk directly to me, the person who will build your project.
                 </p>
               </div>
@@ -88,7 +88,7 @@ const ContactCTA = () => {
                 href="https://wa.me/923346664252?text=Hi%20Saad,%20I%20have%20a%20project%20and%20would%20like%20to%20discuss"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full py-4 px-5 rounded-xl text-sm font-bold text-slate-950 transition-all flex items-center justify-center gap-2.5 bg-emerald-400 hover:bg-emerald-300"
+                className="w-full py-4 px-5 rounded-lg text-sm font-bold text-white transition-all flex items-center justify-center gap-2.5 bg-brand hover:bg-brand-dark"
               >
                 <MessageCircle className="w-5 h-5" />
                 <span>Instant Chat on WhatsApp</span>
@@ -98,14 +98,14 @@ const ContactCTA = () => {
               <div className="space-y-3 pt-2">
                 <a
                   href="mailto:msaadi252gb@gmail.com"
-                  className="flex items-center gap-3.5 p-3.5 rounded-xl bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] transition-colors group"
+                  className="flex items-center gap-3.5 p-3.5 rounded-lg bg-mist hover:bg-line border border-line transition-colors group"
                 >
-                  <div className="w-9 h-9 rounded-lg bg-cyan-500/10 text-cyan-400 flex items-center justify-center flex-shrink-0 transition-transform">
+                  <div className="w-9 h-9 rounded-lg bg-brand-soft text-brand flex items-center justify-center flex-shrink-0 transition-transform">
                     <Mail className="w-4 h-4" />
                   </div>
                   <div>
-                    <div className="text-xs text-slate-400 font-semibold">Email</div>
-                    <div className="text-xs font-semibold text-slate-200 group-hover:text-cyan-300 transition-colors">
+                    <div className="text-sm text-soft font-semibold">Email</div>
+                    <div className="text-sm font-semibold text-ink group-hover:text-brand transition-colors">
                       msaadi252gb@gmail.com
                     </div>
                   </div>
@@ -113,26 +113,26 @@ const ContactCTA = () => {
 
                 <a
                   href="tel:+923346664252"
-                  className="flex items-center gap-3.5 p-3.5 rounded-xl bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] transition-colors group"
+                  className="flex items-center gap-3.5 p-3.5 rounded-lg bg-mist hover:bg-line border border-line transition-colors group"
                 >
-                  <div className="w-9 h-9 rounded-lg bg-cyan-500/10 text-cyan-400 flex items-center justify-center flex-shrink-0 transition-transform">
+                  <div className="w-9 h-9 rounded-lg bg-brand-soft text-brand flex items-center justify-center flex-shrink-0 transition-transform">
                     <Phone className="w-4 h-4" />
                   </div>
                   <div>
-                    <div className="text-xs text-slate-400 font-semibold">Phone</div>
-                    <div className="text-xs font-semibold text-slate-200 group-hover:text-cyan-300 transition-colors">
+                    <div className="text-sm text-soft font-semibold">Phone</div>
+                    <div className="text-sm font-semibold text-ink group-hover:text-brand transition-colors">
                       +92 334 6664252
                     </div>
                   </div>
                 </a>
 
-                <div className="flex items-center gap-3.5 p-3.5 rounded-xl bg-white/[0.03] border border-white/[0.06]">
-                  <div className="w-9 h-9 rounded-lg bg-cyan-500/10 text-cyan-400 flex items-center justify-center flex-shrink-0">
+                <div className="flex items-center gap-3.5 p-3.5 rounded-lg bg-mist border border-line">
+                  <div className="w-9 h-9 rounded-lg bg-brand-soft text-brand flex items-center justify-center flex-shrink-0">
                     <MapPin className="w-4 h-4" />
                   </div>
                   <div>
-                    <div className="text-xs text-slate-400 font-semibold">Location</div>
-                    <div className="text-xs font-semibold text-slate-200">
+                    <div className="text-sm text-soft font-semibold">Location</div>
+                    <div className="text-sm font-semibold text-ink">
                       Islamabad, Pakistan (UTC+5) • Remote Worldwide
                     </div>
                   </div>
@@ -142,7 +142,7 @@ const ContactCTA = () => {
               {/* Download Resume button */}
               <button
                 onClick={downloadCV}
-                className="w-full py-3 px-4 rounded-xl text-xs font-semibold text-slate-300 bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 hover:border-white/20 transition-all flex items-center justify-center gap-2"
+                className="w-full py-3 px-4 rounded-lg text-sm font-semibold text-body bg-mist hover:bg-line border border-line hover:border-line-strong transition-all flex items-center justify-center gap-2"
               >
                 <Download className="w-3.5 h-3.5" />
                 <span>Download Professional CV (PDF)</span>
@@ -152,17 +152,16 @@ const ContactCTA = () => {
 
           {/* Right Column: Interactive Project Inquiry Form (7 cols) */}
           <div className="lg:col-span-7">
-            <div className="p-7 sm:p-8 rounded-2xl bg-[#0d1424] border border-white/[0.08]">
-              <div className="flex items-center gap-2 text-cyan-400 text-xs font-bold font-heading mb-6">
-                <Sparkles className="w-4 h-4" />
-                <span>Send Direct Project Brief</span>
+            <div className="p-7 sm:p-8 rounded-xl bg-white border border-line">
+              <div className="flex items-center gap-2 text-ink text-xl font-bold font-heading mb-6">
+                <span>Send a project brief</span>
               </div>
 
               {submitted ? (
-                <div className="p-8 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-center space-y-3">
-                  <CheckCircle2 className="w-10 h-10 text-emerald-400 mx-auto" />
-                  <h4 className="text-lg font-bold font-heading text-white">Inquiry Initialized!</h4>
-                  <p className="text-xs text-slate-300 max-w-md mx-auto">
+                <div className="p-8 rounded-lg bg-brand-soft border border-brand/30 text-center space-y-3">
+                  <CheckCircle2 className="w-10 h-10 text-brand mx-auto" />
+                  <h4 className="text-lg font-bold font-heading text-ink">Your email is ready</h4>
+                  <p className="text-sm text-body max-w-md mx-auto">
                     Your email client has opened with your brief pre-filled. You can also chat directly on WhatsApp for an immediate response.
                   </p>
                 </div>
@@ -170,7 +169,7 @@ const ContactCTA = () => {
                 <form onSubmit={handleSubmit} className="space-y-5">
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label htmlFor="contact-name" className="block text-xs font-semibold text-slate-300 mb-1.5">
+                      <label htmlFor="contact-name" className="block text-sm font-semibold text-body mb-1.5">
                         Your Name *
                       </label>
                       <input
@@ -181,11 +180,11 @@ const ContactCTA = () => {
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                         placeholder="Alex Morgan"
-                        className="w-full px-4 py-2.5 rounded-xl bg-[#080d19] border border-white/10 text-white text-sm placeholder:text-slate-600 focus:outline-none focus:border-cyan-500 transition-colors"
+                        className="w-full px-4 py-2.5 rounded-lg bg-white border border-line text-ink text-sm placeholder:text-soft focus:outline-none focus:border-brand transition-colors"
                       />
                     </div>
                     <div>
-                      <label htmlFor="contact-email" className="block text-xs font-semibold text-slate-300 mb-1.5">
+                      <label htmlFor="contact-email" className="block text-sm font-semibold text-body mb-1.5">
                         Your Email *
                       </label>
                       <input
@@ -196,14 +195,14 @@ const ContactCTA = () => {
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                         placeholder="alex@startup.io"
-                        className="w-full px-4 py-2.5 rounded-xl bg-[#080d19] border border-white/10 text-white text-sm placeholder:text-slate-600 focus:outline-none focus:border-cyan-500 transition-colors"
+                        className="w-full px-4 py-2.5 rounded-lg bg-white border border-line text-ink text-sm placeholder:text-soft focus:outline-none focus:border-brand transition-colors"
                       />
                     </div>
                   </div>
 
                   {/* 1. What do you need built? */}
                   <div className="space-y-2">
-                    <label className="block text-xs text-slate-300 font-semibold">
+                    <label className="block text-sm text-body font-semibold">
                       1. What do you need built?
                     </label>
                     <div className="flex flex-wrap gap-2">
@@ -214,10 +213,10 @@ const ContactCTA = () => {
                             key={type}
                             type="button"
                             onClick={() => setFormData({ ...formData, projectType: type })}
-                            className={`px-3 py-1.5 rounded-xl text-xs transition-all cursor-pointer ${
+                            className={`px-3 py-1.5 rounded-lg text-sm transition-all cursor-pointer ${
                 active
-                ? "text-slate-950 font-semibold border border-cyan-400/50 bg-cyan-400 hover:bg-cyan-300"
-                : "bg-[#080d19] text-slate-400 hover:text-white border border-white/10 hover:border-cyan-500/30"
+                ? "text-white font-semibold border border-brand/30 bg-brand hover:bg-brand-dark"
+                : "bg-white text-soft hover:text-ink border border-line hover:border-brand/30"
                 }`}
                           >
                             {type}
@@ -229,7 +228,7 @@ const ContactCTA = () => {
 
                   {/* 2. Target Platform */}
                   <div className="space-y-2">
-                    <label className="block text-xs text-slate-300 font-semibold">
+                    <label className="block text-sm text-body font-semibold">
                       2. Target Platform
                     </label>
                     <div className="flex flex-wrap gap-2">
@@ -240,10 +239,10 @@ const ContactCTA = () => {
                             key={plat}
                             type="button"
                             onClick={() => setFormData({ ...formData, platform: plat })}
-                            className={`px-3 py-1.5 rounded-xl text-xs transition-all cursor-pointer ${
+                            className={`px-3 py-1.5 rounded-lg text-sm transition-all cursor-pointer ${
                 active
-                ? "text-slate-950 font-semibold shadow-sm border border-cyan-400/40 bg-cyan-400 hover:bg-cyan-300"
-                : "bg-[#080d19] text-slate-400 hover:text-white border border-white/10 hover:border-cyan-500/30"
+                ? "text-white font-semibold border border-brand/30 bg-brand hover:bg-brand-dark"
+                : "bg-white text-soft hover:text-ink border border-line hover:border-brand/30"
                 }`}
                           >
                             {plat}
@@ -255,7 +254,7 @@ const ContactCTA = () => {
 
                   {/* 3. Approximate Budget */}
                   <div className="space-y-2">
-                    <label className="block text-xs text-slate-300 font-semibold">
+                    <label className="block text-sm text-body font-semibold">
                       3. Approximate Budget
                     </label>
                     <div className="flex flex-wrap gap-2">
@@ -266,10 +265,10 @@ const ContactCTA = () => {
                             key={b}
                             type="button"
                             onClick={() => setFormData({ ...formData, budget: b })}
-                            className={`px-3 py-1.5 rounded-xl text-xs transition-all cursor-pointer ${
+                            className={`px-3 py-1.5 rounded-lg text-sm transition-all cursor-pointer ${
                 active
-                ? "text-slate-950 font-semibold shadow-sm border border-cyan-400/40 bg-cyan-400 hover:bg-cyan-300"
-                : "bg-[#080d19] text-slate-400 hover:text-white border border-white/10 hover:border-cyan-500/30"
+                ? "text-white font-semibold border border-brand/30 bg-brand hover:bg-brand-dark"
+                : "bg-white text-soft hover:text-ink border border-line hover:border-brand/30"
                 }`}
                           >
                             {b}
@@ -280,7 +279,7 @@ const ContactCTA = () => {
                   </div>
 
                   <div>
-                    <label htmlFor="contact-message" className="block text-xs font-semibold text-slate-300 mb-1.5">
+                    <label htmlFor="contact-message" className="block text-sm font-semibold text-body mb-1.5">
                       Project Details / Features Overview *
                     </label>
                     <textarea
@@ -291,13 +290,13 @@ const ContactCTA = () => {
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                       placeholder="What do you want to build, who is it for, and when do you need it?"
-                      className="w-full px-4 py-3 rounded-xl bg-[#080d19] border border-white/10 text-white text-sm placeholder:text-slate-600 focus:outline-none focus:border-cyan-500 transition-colors resize-none"
+                      className="w-full px-4 py-3 rounded-lg bg-white border border-line text-ink text-sm placeholder:text-soft focus:outline-none focus:border-brand transition-colors resize-none"
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className="w-full py-3.5 px-6 rounded-xl font-bold text-sm text-slate-950 transition-all flex items-center justify-center gap-2 bg-cyan-400 hover:bg-cyan-300"
+                    className="w-full py-3.5 px-6 rounded-lg font-bold text-sm text-white transition-all flex items-center justify-center gap-2 bg-brand hover:bg-brand-dark"
                   >
                     <span>{t.contact.sendBrief}</span>
                     <Send className="w-4 h-4" />

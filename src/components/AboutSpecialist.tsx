@@ -20,18 +20,18 @@ const skillGroups = [
 ];
 
 const linkClass =
-  "inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold text-slate-100 border border-white/20 hover:border-white/40 hover:bg-white/[0.04] transition-colors";
+  "inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg text-sm font-semibold text-ink border border-line-strong hover:border-line-strong hover:bg-line transition-colors";
 
 const AboutSpecialist = () => {
   const { t } = useLanguage();
 
   return (
-    <section id="about" className="py-16 lg:py-24 border-t border-white/[0.06]">
+    <section id="about" className="py-16 lg:py-24 bg-mist border-t border-line">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading title={t.about.title} subtitle={t.about.subtitle} />
 
         <div className="mt-10 lg:mt-14 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
-          <div className="lg:col-span-7 space-y-5 text-slate-300 text-base sm:text-lg leading-relaxed">
+          <div className="lg:col-span-7 space-y-5 text-body text-base sm:text-lg leading-relaxed">
             <p>
               I'm a software engineer with live apps on the App Store and Google Play. I take on the whole job, from first
               idea to release, whether you need a chatbot, a business website, a web app, a mobile app or a game.
@@ -46,7 +46,7 @@ const AboutSpecialist = () => {
                 href="/Muhammad_Saad_CV.pdf"
                 download
                 onClick={() => trackEvent("resume_download", { source: "about_specialist" })}
-                className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm font-bold text-slate-950 bg-cyan-400 hover:bg-cyan-300 transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg text-sm font-bold text-white bg-brand hover:bg-brand-dark transition-colors"
               >
                 <Download className="w-4 h-4" />
                 {t.about.downloadResume}
@@ -67,22 +67,22 @@ const AboutSpecialist = () => {
             </div>
           </div>
 
-          <dl className="lg:col-span-5 divide-y divide-white/10 border-y border-white/10 self-start">
+          <dl className="lg:col-span-5 divide-y divide-line border-y border-line self-start">
             {facts.map((fact) => (
               <div key={fact.label} className="py-4">
-                <dt className="text-sm text-slate-400">{fact.label}</dt>
-                <dd className="mt-0.5 font-semibold text-white">{fact.value}</dd>
+                <dt className="text-sm text-soft">{fact.label}</dt>
+                <dd className="mt-0.5 font-semibold text-ink">{fact.value}</dd>
               </div>
             ))}
           </dl>
         </div>
 
-        <h3 className="mt-16 text-2xl font-bold font-heading text-white">Skills and tools</h3>
-        <dl className="mt-6 divide-y divide-white/10 border-y border-white/10">
+        <h3 className="mt-16 text-2xl font-bold font-heading text-ink">Skills and tools</h3>
+        <dl className="mt-6 divide-y divide-line border-y border-line">
           {skillGroups.map((group) => (
             <div key={group.name} className="py-4 sm:grid sm:grid-cols-12 sm:gap-6">
-              <dt className="sm:col-span-3 font-semibold text-white">{group.name}</dt>
-              <dd className="mt-1 sm:mt-0 sm:col-span-9 text-slate-300 leading-relaxed">{group.skills.join(", ")}</dd>
+              <dt className="sm:col-span-3 font-semibold text-ink">{group.name}</dt>
+              <dd className="mt-1 sm:mt-0 sm:col-span-9 text-body leading-relaxed">{group.skills.join(", ")}</dd>
             </div>
           ))}
         </dl>

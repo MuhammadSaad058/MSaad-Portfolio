@@ -202,7 +202,7 @@ const translations: Record<LanguageCode, Translations> = {
       title: "Mobile app pricing",
       subtitle:
         "Fixed starting prices for app projects, with weekly test builds. Websites, chatbots, automation and games are quoted per project after a short chat.",
-      unblockPill: "Need quick unblocking? Book consultation on WhatsApp →",
+      unblockPill: "Not sure what it will cost? Ask me on WhatsApp",
     },
     about: {
       badge: "Engineering Profile",

@@ -21,9 +21,9 @@ const ProjectPoster = ({ project }: { project: ProjectItem }) => {
       onClick={() =>
         trackEvent("project_case_study_view", { project_id: project.id, project_title: project.title })
       }
-      className="group block rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300"
+      className="group block rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
     >
-      <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#0d1424]">
+      <div className="overflow-hidden rounded-xl border border-line bg-white">
         <img
           src={project.posterImage}
           alt={project.imageAlt}
@@ -34,12 +34,12 @@ const ProjectPoster = ({ project }: { project: ProjectItem }) => {
           className="w-full aspect-[6/13] object-cover transition-transform duration-500 ease-out motion-safe:group-hover:scale-[1.04]"
         />
       </div>
-      <h3 className="mt-4 text-lg font-bold font-heading text-white group-hover:text-cyan-300 transition-colors">
+      <h3 className="mt-4 text-lg font-bold font-heading text-ink group-hover:text-brand transition-colors">
         {project.title}
       </h3>
-      <p className="mt-0.5 text-sm text-slate-400 leading-snug">{field}</p>
-      <p className="mt-2 flex items-center gap-1.5 text-xs font-medium text-emerald-300">
-        <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0" />
+      <p className="mt-0.5 text-sm text-soft leading-snug">{field}</p>
+      <p className="mt-2 flex items-center gap-1.5 text-sm font-medium text-brand">
+        <span className="w-1.5 h-1.5 rounded-full bg-brand shrink-0" />
         {store}
       </p>
     </Link>

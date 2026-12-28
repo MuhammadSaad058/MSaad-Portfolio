@@ -14,7 +14,7 @@ const PricingProcess = () => {
   const tiers = [
     {
       name: "Startup MVP Sprint",
-      badge: "Most Popular for Founders",
+      badge: "Best for a first version",
       tagline: "Turn your concept or Figma designs into a live, investor-ready mobile app fast.",
       price: "$1,800",
       priceSub: "Starting from",
@@ -76,7 +76,7 @@ const PricingProcess = () => {
   ];
 
   return (
-    <section id="pricing" className="py-16 lg:py-24 relative bg-transparent border-t border-white/[0.06]">
+    <section id="pricing" className="py-16 lg:py-24 relative bg-transparent border-t border-line">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Header */}
@@ -89,7 +89,7 @@ const PricingProcess = () => {
               href="https://wa.me/923346664252?text=Hi%20Saad,%20I%20would%20like%20to%20book%20a%20consultation%20call%20for%20my%20app"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-xs font-semibold text-cyan-400 bg-cyan-500/10 hover:bg-cyan-500/20 border border-cyan-500/30 px-4 py-2 rounded-full transition-colors"
+              className="text-sm font-semibold text-brand hover:text-brand-dark underline underline-offset-4"
             >
               <span>{t.pricing.unblockPill}</span>
             </a>
@@ -101,41 +101,38 @@ const PricingProcess = () => {
           {tiers.map((tier, idx) => (
             <div
               key={idx}
-              className={`rounded-2xl p-7 sm:p-8 flex flex-col justify-between relative transition-all duration-300 ${
+              className={`rounded-xl p-7 sm:p-8 flex flex-col justify-between relative transition-all duration-300 ${
                 tier.popular
-                ? "bg-[#0d1424] border border-cyan-400 lg:-translate-y-2"
-                : "bg-[#0d1424] border border-white/[0.08] hover:border-white/20"
+                ? "bg-white border-2 border-brand"
+                : "bg-white border border-line hover:border-line-strong"
                 }`}
             >
-              {tier.popular && (
-                <div className="whitespace-nowrap absolute -top-3.5 left-1/2 -translate-x-1/2 px-3.5 py-1 rounded-full text-xs font-extrabold text-slate-950 bg-cyan-400 hover:bg-cyan-300">
-                  {tier.badge}
-                </div>
-              )}
 
               <div>
-                {!tier.popular && (
-                  <span className="text-xs font-bold text-slate-400 px-2.5 py-1 rounded-md bg-white/[0.03] border border-white/[0.06] inline-block mb-3">
-                    {tier.badge}
-                  </span>
-                )}
+                <span
+                  className={`text-sm font-semibold px-2.5 py-1 rounded-md inline-block mb-4 ${
+                    tier.popular ? "bg-brand text-white" : "bg-mist text-body"
+                  }`}
+                >
+                  {tier.badge}
+                </span>
                 
-                <h3 className="text-2xl font-bold font-heading text-white mb-2">
+                <h3 className="text-2xl font-bold font-heading text-ink mb-2">
                   {tier.name}
                 </h3>
-                <p className="text-xs text-slate-400 leading-relaxed mb-6">
+                <p className="text-sm text-soft leading-relaxed mb-6">
                   {tier.tagline}
                 </p>
 
                 {/* Price block */}
-                <div className="mb-6 pb-6 border-b border-white/[0.08]">
-                  <div className="text-xs text-slate-400 font-semibold">
+                <div className="mb-6 pb-6 border-b border-line">
+                  <div className="text-sm text-soft font-semibold">
                     {tier.priceSub}
                   </div>
-                  <div className="text-4xl font-extrabold font-heading text-white tracking-tight mt-0.5">
+                  <div className="text-4xl font-bold font-heading text-ink tracking-tight mt-0.5">
                     {tier.price}
                   </div>
-                  <div className="flex items-center gap-1.5 text-xs font-semibold text-cyan-400 mt-2">
+                  <div className="flex items-center gap-1.5 text-sm font-semibold text-brand mt-2">
                     <Clock className="w-3.5 h-3.5" />
                     <span>Timeline: {tier.timeline}</span>
                   </div>
@@ -143,12 +140,12 @@ const PricingProcess = () => {
 
                 {/* Features List */}
                 <div className="space-y-3 mb-8">
-                  <div className="text-xs font-semibold text-slate-300 mb-2">
-                    What's Included:
+                  <div className="text-sm font-semibold text-body mb-2">
+                    What's included
                   </div>
                   {tier.features.map((feat, fIdx) => (
-                    <div key={fIdx} className="flex items-start gap-2.5 text-xs text-slate-300 leading-normal">
-                      <div className="w-4 h-4 rounded-full bg-cyan-500/20 text-cyan-400 flex items-center justify-center flex-shrink-0 mt-0.5">
+                    <div key={fIdx} className="flex items-start gap-2.5 text-sm text-body leading-normal">
+                      <div className="w-4 h-4 rounded-full bg-brand-soft text-brand flex items-center justify-center flex-shrink-0 mt-0.5">
                         <Check className="w-2.5 h-2.5 stroke-[3]" />
                       </div>
                       <span>{feat}</span>
@@ -160,10 +157,10 @@ const PricingProcess = () => {
               {/* Action */}
               <button
                 onClick={scrollToContact}
-                className={`w-full py-3.5 px-4 rounded-xl text-xs font-bold transition-all duration-200 flex items-center justify-center gap-1.5 ${
+                className={`w-full py-3.5 px-4 rounded-lg text-sm font-bold transition-all duration-200 flex items-center justify-center gap-1.5 ${
                 tier.popular
-                ? "text-slate-950 bg-cyan-400 hover:bg-cyan-300"
-                : "bg-white/[0.04] hover:bg-cyan-500 hover:text-white text-slate-200 border border-white/10 hover:border-cyan-500"
+                ? "text-white bg-brand hover:bg-brand-dark"
+                : "bg-white hover:bg-mist text-ink border border-line-strong"
                 }`}
               >
                 <span>{tier.ctaText}</span>

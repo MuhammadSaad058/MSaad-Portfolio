@@ -17,12 +17,6 @@ const Navbar = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  /* Force dark mode */
-  useEffect(() => {
-    document.documentElement.classList.add("dark");
-    document.documentElement.classList.remove("light");
-  }, []);
-
   useEffect(() => {
     const handleActiveSectionChange = (event: Event) => {
       setActiveSection((event as CustomEvent<string>).detail);
@@ -70,13 +64,10 @@ const Navbar = () => {
   };
 
   return (
-    <header className="fixed top-2 sm:top-4 inset-x-0 z-50 flex justify-center px-2 sm:px-6 pointer-events-none">
-      <div className="w-full max-w-7xl mx-auto pointer-events-auto">
+    <header className="fixed top-0 inset-x-0 z-50 bg-white border-b border-line">
+      <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <nav
-          className={cn(
-            "rounded-full transition-all duration-300 px-3 sm:px-6 py-2 sm:py-2.5 flex items-center justify-between gap-1.5 sm:gap-4",
-            "bg-[#0b1120]/95 backdrop-blur-md border border-white/10"
-          )}
+          className="h-16 flex items-center justify-between gap-2 sm:gap-4"
         >
           {/* ── Left: Branding + Status Pill ── */}
           <a
@@ -88,11 +79,8 @@ const Navbar = () => {
 
             <div className="flex flex-col text-left min-w-0">
               <div className="flex items-center gap-1.5 sm:gap-2">
-                <span className="font-display font-black text-sm md:text-base tracking-tight text-white group-hover:text-cyan-400 transition-colors whitespace-nowrap">
+                <span className="font-heading font-bold text-base sm:text-lg tracking-tight text-ink group-hover:text-brand transition-colors whitespace-nowrap">
                   Muhammad Saad
-                </span>
-                <span className="hidden md:inline-flex items-center px-2 py-0.5 rounded-full text-xs font-bold text-cyan-300 bg-cyan-500/10 border border-cyan-500/30 whitespace-nowrap">
-                  {t.nav.availableForHire}
                 </span>
               </div>
             </div>
@@ -108,10 +96,10 @@ const Navbar = () => {
                   href={`/#${item.href}`}
                   onClick={(e) => handleNavClick(e, item.href)}
                   className={cn(
-                    "relative px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wide transition-colors duration-200 whitespace-nowrap",
+                    "relative px-3 py-2 rounded-lg text-sm font-medium transition-colors duration-200 whitespace-nowrap",
                     isActive
-                      ? "text-cyan-400 bg-cyan-500/10"
-                      : "text-slate-300 hover:text-white hover:bg-white/[0.04]"
+                      ? "text-brand"
+                      : "text-body hover:text-ink"
                   )}
                 >
                   <span>{item.label}</span>
@@ -123,15 +111,17 @@ const Navbar = () => {
           {/* ── Right Actions: Language + Resume + Order Your App + Menu Toggle ── */}
           <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
             {/* Language Selector Dropdown */}
-            <LanguageSelector variant="navbar" />
+            <div className="hidden min-[380px]:block">
+              <LanguageSelector variant="navbar" />
+            </div>
 
             {/* Resume button (hidden on mobile, visible from tablet up) */}
             <button
               onClick={downloadCV}
-              className="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold text-slate-300 hover:text-white bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.08] transition-all whitespace-nowrap shrink-0"
+              className="hidden xl:inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-semibold text-body hover:text-ink bg-mist hover:bg-line border border-line transition-all whitespace-nowrap shrink-0"
               title="Download CV"
             >
-              <Download className="w-3.5 h-3.5 text-cyan-400 shrink-0" />
+              <Download className="w-3.5 h-3.5 text-brand shrink-0" />
               <span>{t.nav.resume}</span>
             </button>
 
@@ -141,7 +131,7 @@ const Navbar = () => {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => trackEvent("contact_whatsapp", { source: "navbar_order_app" })}
-              className="inline-flex items-center gap-1 px-2.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-xs font-bold text-slate-950 transition-all whitespace-nowrap shrink-0 bg-cyan-400 hover:bg-cyan-300"
+              className="inline-flex items-center gap-1 px-3 sm:px-4 py-2 rounded-lg text-sm sm:text-sm font-bold text-white transition-all whitespace-nowrap shrink-0 bg-brand hover:bg-brand-dark"
             >
               <span className="hidden sm:inline">{t.nav.orderApp}</span>
               <span className="sm:hidden">WhatsApp</span>
@@ -151,12 +141,12 @@ const Navbar = () => {
             {/* Mobile menu toggle */}
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="lg:hidden w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.08] flex items-center justify-center text-slate-300 hover:text-white transition-all cursor-pointer shrink-0"
+              className="lg:hidden w-9 h-9 rounded-lg bg-mist hover:bg-line border border-line flex items-center justify-center text-body hover:text-ink transition-all cursor-pointer shrink-0"
               aria-label="Toggle navigation"
               aria-expanded={isMobileMenuOpen}
             >
               {isMobileMenuOpen ? (
-                <X className="w-4 h-4 text-cyan-400" />
+                <X className="w-4 h-4 text-brand" />
               ) : (
                 <Menu className="w-4 h-4" />
               )}
@@ -170,22 +160,22 @@ const Navbar = () => {
               {/* Backdrop */}
               <div
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="fixed inset-0 z-40 bg-black/60 lg:hidden pointer-events-auto"
+                className="fixed inset-x-0 top-16 bottom-0 z-40 bg-ink/40 lg:hidden pointer-events-auto"
               />
 
               {/* Floating Menu Drawer */}
               <div
-                className="fixed top-16 sm:top-20 left-3 right-3 sm:left-6 sm:right-6 z-50 lg:hidden max-w-lg mx-auto bg-[#0b1120] border border-white/10 rounded-3xl p-5 overflow-hidden max-h-[calc(100vh-5rem)] flex flex-col justify-between pointer-events-auto space-y-4"
+                className="fixed top-[4.5rem] left-3 right-3 sm:left-6 sm:right-6 z-50 lg:hidden max-w-lg mx-auto bg-white border border-line rounded-2xl p-5 overflow-hidden max-h-[calc(100vh-5rem)] flex flex-col justify-between pointer-events-auto space-y-4"
               >
                 {/* Drawer Header */}
-                <div className="flex items-center justify-between pb-3 border-b border-white/[0.08]">
+                <div className="flex items-center justify-between pb-3 border-b border-line">
                   <div className="flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                    <span className="text-xs font-semibold text-emerald-400">
+                    <span className="w-2 h-2 rounded-full bg-brand" />
+                    <span className="text-sm font-semibold text-brand">
                       {t.nav.availableForHire}
                     </span>
                   </div>
-                  <span className="text-xs text-slate-400 font-semibold">
+                  <span className="text-sm text-soft font-semibold">
                     Navigation
                   </span>
                 </div>
@@ -198,10 +188,10 @@ const Navbar = () => {
                       href={`/#${item.href}`}
                       onClick={(e) => handleNavClick(e, item.href)}
                       className={cn(
-                        "px-3 py-2.5 rounded-xl text-xs font-semibold text-center transition-colors",
+                        "px-3 py-2.5 rounded-lg text-sm font-semibold text-center transition-colors",
                         activeSection === item.href
-                          ? "text-cyan-400 bg-cyan-500/15 border border-cyan-500/40 font-bold"
-                          : "text-slate-300 hover:text-white bg-white/[0.03] border border-white/[0.06]"
+                          ? "text-brand bg-brand-soft border border-brand/30 font-bold"
+                          : "text-body hover:text-ink bg-mist border border-line"
                       )}
                     >
                       {item.label}
@@ -216,16 +206,16 @@ const Navbar = () => {
                 <div className="pt-2 flex gap-2">
                   <button
                     onClick={downloadCV}
-                    className="flex-1 py-2.5 rounded-xl text-xs font-semibold text-slate-300 bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 flex items-center justify-center gap-1.5 transition-colors"
+                    className="flex-1 py-2.5 rounded-lg text-sm font-semibold text-body bg-mist hover:bg-line border border-line flex items-center justify-center gap-1.5 transition-colors"
                   >
-                    <Download className="w-3.5 h-3.5 text-cyan-400" />
+                    <Download className="w-3.5 h-3.5 text-brand" />
                     <span>{t.nav.resume} (PDF)</span>
                   </button>
                   <a
                     href="https://wa.me/923346664252?text=Hi%20Saad,%20I%20would%20like%20to%20discuss%20a%20project"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-1 py-2.5 rounded-xl text-xs font-bold text-center text-slate-950 transition-all flex items-center justify-center gap-1.5 bg-emerald-400 hover:bg-emerald-300"
+                    className="flex-1 py-2.5 rounded-lg text-sm font-bold text-center text-white transition-all flex items-center justify-center gap-1.5 bg-brand hover:bg-brand-dark"
                   >
                     <span>Instant WhatsApp</span>
                   </a>

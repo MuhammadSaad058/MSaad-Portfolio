@@ -18,7 +18,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="bg-transparent border-t border-white/[0.06] pt-16 pb-12 text-slate-400 relative z-10">
+    <footer className="bg-ink pt-16 pb-12 text-white/70 relative z-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 mb-12">
           
@@ -27,7 +27,7 @@ const Footer = () => {
             <span className="text-2xl font-bold font-heading text-white tracking-tight">
               Muhammad Saad
             </span>
-            <p className="text-sm text-slate-400 max-w-sm leading-relaxed">
+            <p className="text-sm text-white/70 max-w-sm leading-relaxed">
               Full-stack AI developer for business websites, AI chatbots, mobile apps, web apps and games.
             </p>
             <div className="flex items-center gap-3 pt-2">
@@ -35,7 +35,7 @@ const Footer = () => {
                 href="https://github.com/MuhammadSaad058"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2.5 rounded-xl bg-white/[0.04] hover:bg-cyan-500 text-slate-300 hover:text-white border border-white/10 transition-colors"
+                className="p-2.5 rounded-lg bg-white/10 hover:bg-white/20 text-white hover:text-white  transition-colors"
                 title="GitHub"
                 aria-label="Muhammad Saad on GitHub"
               >
@@ -45,7 +45,7 @@ const Footer = () => {
                 href="https://www.linkedin.com/in/muhammad-saad-5b2486204"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2.5 rounded-xl bg-white/[0.04] hover:bg-cyan-500 text-slate-300 hover:text-white border border-white/10 transition-colors"
+                className="p-2.5 rounded-lg bg-white/10 hover:bg-white/20 text-white hover:text-white  transition-colors"
                 title="LinkedIn"
                 aria-label="Muhammad Saad on LinkedIn"
               >
@@ -55,7 +55,7 @@ const Footer = () => {
                 href="https://wa.me/923346664252"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2.5 rounded-xl bg-white/[0.04] hover:bg-emerald-500 text-slate-300 hover:text-white border border-white/10 transition-colors"
+                className="p-2.5 rounded-lg bg-white/10 hover:bg-white/20 text-white hover:text-white  transition-colors"
                 title="WhatsApp"
                 aria-label="Contact Muhammad Saad on WhatsApp"
               >
@@ -63,7 +63,7 @@ const Footer = () => {
               </a>
               <a
                 href="mailto:msaadi252gb@gmail.com"
-                className="p-2.5 rounded-xl bg-white/[0.04] hover:bg-cyan-500 text-slate-300 hover:text-white border border-white/10 transition-colors"
+                className="p-2.5 rounded-lg bg-white/10 hover:bg-white/20 text-white hover:text-white  transition-colors"
                 title="Email"
                 aria-label="Send email to Muhammad Saad"
               >
@@ -74,15 +74,15 @@ const Footer = () => {
 
           {/* Quick Nav (4 cols) */}
           <div className="lg:col-span-4 space-y-3">
-            <div className="text-xs font-bold text-white font-heading">
+            <div className="text-sm font-bold text-white font-heading">
               Navigation
             </div>
-            <div className="grid grid-cols-2 gap-2 text-xs">
+            <div className="grid grid-cols-2 gap-2 text-sm">
               {navLinks.map((link) => (
                 <a
                   key={link.label}
                   href={link.href}
-                  className="hover:text-cyan-400 transition-colors"
+                  className="hover:text-white transition-colors"
                 >
                   {link.label}
                 </a>
@@ -92,17 +92,17 @@ const Footer = () => {
 
           {/* Contact Summary (3 cols) */}
           <div className="lg:col-span-3 space-y-3">
-            <div className="text-xs font-bold text-white font-heading">
+            <div className="text-sm font-bold text-white font-heading">
               Direct Contact
             </div>
-            <div className="space-y-1.5 text-xs text-slate-400">
+            <div className="space-y-1.5 text-sm text-white/70">
               <div>msaadi252gb@gmail.com</div>
               <div>+92 334 6664252</div>
               <div>Islamabad, Pakistan (UTC+5)</div>
             </div>
             <button
               onClick={scrollToTop}
-              className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-cyan-400 hover:text-cyan-300 transition-colors cursor-pointer"
+              className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-white hover:text-white transition-colors cursor-pointer"
               aria-label="Scroll back to top of page"
             >
               <span>Back to Top</span>
@@ -113,7 +113,7 @@ const Footer = () => {
         </div>
 
         {/* Bottom bar */}
-        <div className="pt-8 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <div className="pt-8 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-white/70">
           <div>
             © {currentYear} Muhammad Saad. All rights reserved.
           </div>
