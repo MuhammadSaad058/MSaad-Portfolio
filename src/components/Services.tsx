@@ -1,193 +1,66 @@
+import { Bot, Gamepad2, Globe, LayoutDashboard, LucideIcon, MessageCircle, Smartphone, Workflow } from "lucide-react";
+import { Link } from "react-router-dom";
 import SectionHeading from "@/components/SectionHeading";
-import { Smartphone, Zap, Database, Rocket, LayoutDashboard, Wrench, ArrowRight, ChevronDown } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import { ServiceItem, servicesData } from "@/data/servicesData";
+import { trackEvent } from "@/lib/analytics";
+
+const icons: Record<ServiceItem["id"], LucideIcon> = {
+  chatbots: Bot,
+  websites: Globe,
+  mobile: Smartphone,
+  automation: Workflow,
+  webapps: LayoutDashboard,
+  games: Gamepad2,
+};
 
 const Services = () => {
   const { t } = useLanguage();
-  const scrollToContact = () => {
-    const section = document.getElementById("contact");
-    if (section) {
-      section.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-  };
-
-  const services = [
-    {
-      icon: <Smartphone className="w-6 h-6 text-cyan-400" />,
-      badge: "iOS & Android",
-      tagline: "React Native & Flutter Engineering",
-      title: "Custom Mobile App Development",
-      description:
-        "End-to-end cross-platform mobile development that feels 100% native. Buttery 60fps animations, offline-first data sync, hardware sensor access, and simultaneous deployment to Apple App Store and Google Play from a single codebase.",
-      deliverables: [
-        "Single unified codebase for iOS & Android with native feel",
-        "60fps micro-animations with Reanimated & Gesture Handler",
-        "Offline-first synchronization with local cache & SQLite",
-        "Hardware integrations: GPS, camera, biometric auth & APNs/FCM",
-        "Full source code ownership with strict TypeScript architecture",
-      ],
-      ctaText: "Start Mobile Project",
-      accentBg: "bg-cyan-500/10",
-    },
-    {
-      icon: <Rocket className="w-6 h-6 text-cyan-400" />,
-      badge: "Rapid Launch",
-      tagline: "From Wireframe to Store Release",
-      title: "Startup MVP Engineering (2–4 Weeks)",
-      description:
-        "Got a startup concept? Validate in the real market with a high-converting MVP — complete with cross-platform mobile apps, cloud backend, user authentication, in-app purchases / Stripe, and an intuitive administrative portal.",
-      deliverables: [
-        "Laser-focused MVP architecture designed for high user retention",
-        "Firebase / Supabase cloud database, auth, and automated storage",
-        "Administrative dashboard for user management & live analytics",
-        "Payment integration (Stripe, Apple IAP, Google Play Billing)",
-        "100% store submission ready with TestFlight beta deployment",
-      ],
-      ctaText: "Build My Startup MVP",
-      accentBg: "bg-cyan-500/10",
-    },
-    {
-      icon: <Database className="w-6 h-6 text-emerald-400" />,
-      badge: "Cloud Scalability",
-      tagline: "Serverless, Real-time & Scalable",
-      title: "Firebase & Supabase Cloud Architecture",
-      description:
-        "Zero-DevOps serverless cloud backend infrastructure built to effortlessly scale to hundreds of thousands of users. Real-time document databases, secure row-level security (RLS), serverless cloud functions, and robust webhook pipelines.",
-      deliverables: [
-        "Firebase Firestore & Realtime DB schema design & indexing",
-        "Supabase PostgreSQL with Row Level Security (RLS) policies",
-        "Node.js REST APIs and serverless automated Cloud Functions",
-        "Third-party APIs (Google Maps, Twilio, SendGrid, RevenueCat)",
-        "Push notifications delivery with FCM and Apple APNs",
-      ],
-      ctaText: "Integrate Backend",
-      accentBg: "bg-emerald-500/10",
-    },
-    {
-      icon: <Zap className="w-6 h-6 text-cyan-400" />,
-      badge: "100% Approval",
-      tagline: "Apple & Google Play Compliance",
-      title: "App Store Publishing & Code Rescue",
-      description:
-        "App rejected by Apple or struggling with first-time submission? I handle the entire submission pipeline — Apple Developer certificates, provisioning profiles, privacy manifests, Google Play policy audits, and rejection resolution.",
-      deliverables: [
-        "Apple Developer account & provisioning profile configuration",
-        "App Store Connect metadata, privacy nutrition labels & store assets",
-        "Google Play Console target API & privacy policy compliance",
-        "TestFlight & Google Play Internal beta distribution setups",
-        "Direct resolution of Apple Human Interface guideline issues",
-      ],
-      ctaText: "Publish My App",
-      accentBg: "bg-cyan-500/10",
-    },
-    {
-      icon: <LayoutDashboard className="w-6 h-6 text-cyan-400" />,
-      badge: "Web & SaaS",
-      tagline: "Modern Responsive Portals",
-      title: "React.js Web Apps & Admin Dashboards",
-      description:
-        "High-performance web applications, customer portals, and internal administrative dashboards built with React.js, TypeScript, and modern styling — fully responsive across mobile, tablet, and desktop screens.",
-      deliverables: [
-        "Modular component architecture with React 18 & strict TypeScript",
-        "Ultra-responsive mobile-first layout for tablets and desktops",
-        "Role-based access control (RBAC) & user permission tiers",
-        "Live interactive charts, real-time tables, and data exports",
-        "Optimized deployment on Vercel with automatic CI/CD pipelines",
-      ],
-      ctaText: "Build Web App",
-      accentBg: "bg-cyan-500/10",
-    },
-    {
-      icon: <Wrench className="w-6 h-6 text-cyan-400" />,
-      badge: "Optimization",
-      tagline: "Zero Stutter & Stability",
-      title: "Performance Tuning & Bug Fixing",
-      description:
-        "Stuck with sluggish frame rates, random app crashes, or outdated dependencies? I audit and overhaul React Native codebases to restore sub-second launch times, eliminate UI thread stutter, and upgrade architecture.",
-      deliverables: [
-        "Flamegraph profiling & UI thread bottleneck removal",
-        "Memory leak detection & render cycle reduction",
-        "Hermes engine & React Native Architecture migration",
-        "Crashlytics error resolution & boundary hardening",
-        "Legacy package upgrades without breaking changes",
-      ],
-      ctaText: "Optimize My App",
-      accentBg: "bg-cyan-500/10",
-    },
-  ];
 
   return (
-    <section id="services" className="py-16 lg:py-24 relative bg-transparent border-t border-white/[0.06]">
+    <section id="services" className="py-16 lg:py-24 border-t border-white/[0.06]">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <SectionHeading title={t.services.title} subtitle={t.services.subtitle} />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
-        {/* Section Header */}
-        <div className="mb-10 lg:mb-14">
-          <SectionHeading title={t.services.title} subtitle={t.services.subtitle} />
-
-        </div>
-
-        {/* 6 Services Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-          {services.map((service, index) => (
-            <div
-              key={index}
-              className={`rounded-2xl p-6 sm:p-7 bg-[#0d1424] border border-white/[0.08] transition-all duration-300 flex flex-col justify-between group`}
-            >
-              <div>
-                {/* Header Icon + Badge */}
-                <div className="flex items-center justify-between mb-5">
-                  <div className={`p-3 rounded-xl ${service.accentBg} border border-white/10 group-hover:scale-110 transition-transform duration-300`}>
-                    {service.icon}
-                  </div>
-                  <span className="text-xs font-semibold text-slate-400 px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.06]">
-                    {service.badge}
-                  </span>
-                </div>
-
-                <div className="text-xs font-semibold text-cyan-400 mb-1">
-                  {service.tagline}
-                </div>
-                <h3 className="text-xl font-bold font-heading text-white mb-3 group-hover:text-cyan-300 transition-colors">
-                  {service.title}
-                </h3>
-                <p className="text-slate-400 text-sm leading-relaxed mb-6">
-                  {service.description}
-                </p>
-
-                {/* Deliverables List */}
-                <details className="group/d border-t border-white/10 pt-4 mb-6">
-                  <summary className="flex items-center justify-between cursor-pointer list-none text-sm font-semibold text-slate-200 [&::-webkit-details-marker]:hidden">
-                    Key deliverables
-                    <ChevronDown className="w-4 h-4 text-slate-400 transition-transform group-open/d:rotate-180" />
-                  </summary>
-                  <div className="space-y-2.5 pt-4">
-                  {service.deliverables.map((item, itemIdx) => (
-                    <div key={itemIdx} className="flex items-start gap-2 text-xs text-slate-400 leading-normal">
-                      <div className="w-1.5 h-1.5 rounded-full bg-cyan-400 mt-1.5 flex-shrink-0" />
-                      <span>{item}</span>
-                    </div>
+        <div className="mt-10 lg:mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+          {servicesData.map((service) => {
+            const Icon = icons[service.id];
+            return (
+              <div key={service.id} className="flex flex-col rounded-2xl bg-[#0d1424] border border-white/[0.08] p-6 sm:p-7">
+                <Icon className="w-7 h-7 text-cyan-300" aria-hidden="true" />
+                <h3 className="mt-5 text-xl font-bold font-heading text-white">{service.title}</h3>
+                <p className="mt-2 text-slate-300 leading-relaxed">{service.description}</p>
+                <ul className="mt-4 mb-6 space-y-2 text-sm text-slate-400 list-disc pl-4 marker:text-cyan-400">
+                  {service.deliverables.map((item) => (
+                    <li key={item}>{item}</li>
                   ))}
-                  </div>
-                </details>
+                </ul>
+                <div className="mt-auto flex flex-col gap-3 border-t border-white/10 pt-5 text-sm font-semibold">
+                  {service.proof && (
+                    <Link to={service.proof.href} className="text-cyan-300 hover:text-cyan-200 underline underline-offset-4">
+                      {service.proof.label}
+                    </Link>
+                  )}
+                  <a
+                    href={`https://wa.me/923346664252?text=${encodeURIComponent(
+                      `Hi Saad, I would like to talk about: ${service.title}`
+                    )}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => trackEvent("contact_whatsapp", { source: `service_${service.id}` })}
+                    className="inline-flex items-center gap-2 text-white hover:text-cyan-200 transition-colors"
+                  >
+                    <MessageCircle className="w-4 h-4 text-emerald-300" />
+                    Ask about this on WhatsApp
+                  </a>
+                </div>
               </div>
-
-              {/* Action Button */}
-              <button
-                onClick={scrollToContact}
-                className="w-full py-2.5 px-4 rounded-xl text-xs font-semibold text-slate-200 bg-white/[0.04] hover:bg-cyan-500 hover:text-white border border-white/10 hover:border-cyan-500 transition-all duration-200 flex items-center justify-center gap-1.5 group/btn"
-              >
-                <span>{service.ctaText}</span>
-                <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover/btn:translate-x-1" />
-              </button>
-            </div>
-          ))}
+            );
+          })}
         </div>
-
       </div>
     </section>
   );
 };
 
 export default Services;
-

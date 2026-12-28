@@ -5,7 +5,6 @@ import Projects from "@/components/Projects";
 import PricingProcess from "@/components/PricingProcess";
 import AboutSpecialist from "@/components/AboutSpecialist";
 import EngineeringJourney from "@/components/EngineeringJourney";
-import Reviews from "@/components/Reviews";
 import FAQ from "@/components/FAQ";
 import ContactCTA from "@/components/ContactCTA";
 import Footer from "@/components/Footer";
@@ -18,12 +17,11 @@ const Index = () => {
     const handleScroll = () => {
       const sections = [
         "hero",
-        "projects",
         "services",
+        "projects",
         "about",
         "pricing",
         "experience",
-        "reviews",
         "faq",
         "contact",
       ];
@@ -56,12 +54,11 @@ const Index = () => {
   return (
     <div className="scroll-smooth bg-transparent text-slate-100 min-h-screen relative selection:bg-cyan-500/30 selection:text-cyan-200">
       <Hero />
-      <Projects />
       <Services />
+      <Projects />
       <AboutSpecialist />
       <PricingProcess />
       <EngineeringJourney />
-      <Reviews />
       <FAQ />
       <ContactCTA />
       <Footer />

@@ -8,29 +8,32 @@ const ContactCTA = () => {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
-    projectType: "MVP Sprint (2-4 wks)",
-    platform: "iOS & Android",
-    budget: "$2,500 - $5,000",
+    projectType: "Something else",
+    platform: "Not sure yet",
+    budget: "Not sure yet",
     message: "",
   });
   const [submitted, setSubmitted] = useState(false);
 
   const projectTypes = [
-    "MVP Sprint (2-4 wks)",
-    "Complete Mobile App",
-    "Agora Audio/Video WebRTC",
-    "App Store Publishing / Rescue",
-    "Dedicated Retainer",
+    "AI chatbot",
+    "Business website",
+    "Mobile app",
+    "Web app / dashboard",
+    "AI automation",
+    "Game",
+    "Something else",
   ];
 
   const platforms = [
+    "Web",
     "iOS & Android",
-    "iOS Only",
-    "Android Only",
-    "Mobile + Web",
+    "Web + mobile",
+    "Not sure yet",
   ];
 
   const budgets = [
+    "Not sure yet",
     "< $2,500",
     "$2,500 - $5,000",
     "$5,000 - $10,000",
@@ -73,16 +76,16 @@ const ContactCTA = () => {
             <div className="p-7 rounded-2xl bg-[#0d1424] border border-white/[0.08] space-y-6">
               <div>
                 <h3 className="text-xl font-bold font-heading text-white mb-2">
-                  Direct Engineering Access
+                  Talk to me directly
                 </h3>
                 <p className="text-sm text-slate-400 leading-relaxed">
-                  Have a question, wireframe, or urgent store publishing deadline? Reach out directly — no agency sales reps, just direct senior mobile engineering.
+                  You talk directly to me, the person who will build your project.
                 </p>
               </div>
 
               {/* Instant WhatsApp CTA */}
               <a
-                href="https://wa.me/923346664252?text=Hi%20Saad,%20I%20have%20a%20mobile%20app%20project%20and%20would%20like%20to%20discuss"
+                href="https://wa.me/923346664252?text=Hi%20Saad,%20I%20have%20a%20project%20and%20would%20like%20to%20discuss"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full py-4 px-5 rounded-xl text-sm font-bold text-slate-950 transition-all flex items-center justify-center gap-2.5 bg-emerald-400 hover:bg-emerald-300"
@@ -287,7 +290,7 @@ const ContactCTA = () => {
                       rows={4}
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      placeholder="Tell me about your app idea, key features, target deadline, and whether you have Figma designs ready..."
+                      placeholder="What do you want to build, who is it for, and when do you need it?"
                       className="w-full px-4 py-3 rounded-xl bg-[#080d19] border border-white/10 text-white text-sm placeholder:text-slate-600 focus:outline-none focus:border-cyan-500 transition-colors resize-none"
                     />
                   </div>

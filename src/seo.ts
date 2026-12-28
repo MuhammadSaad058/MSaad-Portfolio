@@ -1,4 +1,5 @@
 import { projectsData, ProjectItem } from "@/data/projectsData";
+import { servicesData } from "@/data/servicesData";
 
 /** The only place the public address is set. Canonical tags, link previews, sitemap and robots.txt all use it. */
 export const SITE_URL = "https://m-saad-portfolio-six.vercel.app";
@@ -40,18 +41,24 @@ const person = {
   familyName: "Saad",
   url: `${SITE_URL}/`,
   image: `${SITE_URL}/ProfilePic.webp`,
-  jobTitle: "Software Engineer & Full-Stack Developer",
+  jobTitle: "Full-Stack AI Developer",
   description:
-    "Software engineer and full-stack developer building web apps, React Native and Flutter mobile apps, and cloud backends.",
+    "Full-stack AI developer for business websites, AI chatbots, mobile apps, web apps and games.",
   email: "mailto:msaadi252gb@gmail.com",
   telephone: "+923346664252",
   address: { "@type": "PostalAddress", addressLocality: "Islamabad", addressCountry: "PK" },
   sameAs: ["https://www.linkedin.com/in/muhammad-saad-5b2486204", "https://github.com/MuhammadSaad058"],
   alumniOf: { "@type": "CollegeOrUniversity", name: "COMSATS University Islamabad" },
   worksFor: { "@type": "Organization", name: "Mubbits" },
+  makesOffer: servicesData.map((s) => ({
+    "@type": "Offer",
+    itemOffered: { "@type": "Service", name: s.title, description: s.description },
+  })),
   knowsAbout: [
-    "Software Engineering",
-    "Full-Stack Web Development",
+    "AI Chatbot Development",
+    "AI Integration",
+    "Website Development",
+    "Full-Stack Development",
     "Mobile App Development",
     "React.js",
     "Next.js",
@@ -80,14 +87,14 @@ const appSchema = (p: ProjectItem) => ({
 });
 
 const homeSeo: PageSeo = {
-  title: "Muhammad Saad | Full-Stack, React Native & Flutter Developer",
+  title: "Full-Stack AI Developer for Apps & Websites | Muhammad Saad",
   description:
-    "Muhammad Saad is a software engineer in Pakistan building web apps, React Native and Flutter mobile apps, and cloud backends. See 10 live apps with case studies.",
+    "Hire Muhammad Saad to build your AI chatbot, business website, mobile app or game. See 10 live apps, services and pricing, and chat directly on WhatsApp.",
   canonical: `${SITE_URL}/`,
   robots: INDEXABLE,
   ogType: "profile",
   image: `${SITE_URL}/og/home.jpg`,
-  imageAlt: "Muhammad Saad, software engineer and full-stack developer",
+  imageAlt: "Muhammad Saad, full-stack AI developer",
   jsonLd: [
     {
       "@context": "https://schema.org",
@@ -106,7 +113,7 @@ const homeSeo: PageSeo = {
           "@type": "ProfilePage",
           "@id": `${SITE_URL}/#webpage`,
           url: `${SITE_URL}/`,
-          name: "Muhammad Saad | Software Engineer & Full-Stack Developer",
+          name: "Muhammad Saad | Full-Stack AI Developer",
           dateModified: LAST_MODIFIED,
           isPartOf: { "@id": WEBSITE_ID },
           mainEntity: { "@id": PERSON_ID },

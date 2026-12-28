@@ -15,7 +15,8 @@ const skillGroups = [
   { name: "Backend & data", skills: ["Firebase Firestore", "Supabase", "Node.js REST APIs", "SQL / PostgreSQL", "MongoDB", "Agora WebRTC SFU"] },
   { name: "State & architecture", skills: ["Redux Toolkit", "Zustand", "Riverpod", "BLoC", "Context API", "TanStack Query"] },
   { name: "Game development", skills: ["Real-time multiplayer", "Reanimated 3", "Gesture Handler", "Supabase Realtime", "Leaderboards & progression"] },
-  { name: "Tools & release", skills: ["App Store Connect", "Google Play Console", "TestFlight & CI/CD", "Cursor", "Google Antigravity", "GitHub Copilot"] },
+  { name: "AI-assisted development", skills: ["Cursor", "Google Antigravity", "GitHub Copilot"] },
+  { name: "Release", skills: ["App Store Connect", "Google Play Console", "TestFlight & CI/CD"] },
 ];
 
 const linkClass =
@@ -32,9 +33,8 @@ const AboutSpecialist = () => {
         <div className="mt-10 lg:mt-14 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
           <div className="lg:col-span-7 space-y-5 text-slate-300 text-base sm:text-lg leading-relaxed">
             <p>
-              I'm a software engineer who takes products from first idea to live release: web applications and
-              dashboards in React.js and Next.js, cross-platform mobile apps in React Native and Flutter, and AI
-              integrations where they help.
+              I'm a software engineer with live apps on the App Store and Google Play. I take on the whole job, from first
+              idea to release, whether you need a chatbot, a business website, a web app, a mobile app or a game.
             </p>
             <p>
               I have delivered 11+ production apps. That work covers backend APIs, database design with SQL, Firebase

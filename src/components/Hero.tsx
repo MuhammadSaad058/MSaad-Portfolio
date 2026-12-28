@@ -20,7 +20,6 @@ const Hero = () => {
   const stats = [
     { value: "11+", label: t.hero.appsShipped },
     { value: "2+", label: t.hero.experience },
-    { value: "5.0", label: t.hero.clientRating },
     { value: "100%", label: t.hero.storePass },
   ];
 
@@ -75,7 +74,7 @@ const Hero = () => {
               src="/profile-portrait.webp"
               srcSet="/profile-portrait-480.webp 480w, /profile-portrait.webp 760w"
               sizes="(min-width: 1024px) 480px, 92vw"
-              alt="Muhammad Saad, software engineer and full-stack developer"
+              alt="Muhammad Saad, full-stack AI developer"
               width={760}
               height={1013}
               fetchPriority="high"
@@ -84,7 +83,7 @@ const Hero = () => {
           </div>
         </div>
 
-        <dl className="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-y-8 gap-x-6 border-t border-white/10 pt-8">
+        <dl className="mt-12 grid grid-cols-2 sm:grid-cols-3 gap-y-8 gap-x-6 border-t border-white/10 pt-8">
           {stats.map((stat) => (
             <div key={stat.label} className="flex flex-col-reverse">
               <dt className="text-sm text-slate-400 mt-1">{stat.label}</dt>

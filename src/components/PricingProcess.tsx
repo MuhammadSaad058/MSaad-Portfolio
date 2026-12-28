@@ -57,7 +57,7 @@ const PricingProcess = () => {
     {
       name: "Dedicated Monthly Engineering",
       badge: "Continuous Velocity",
-      tagline: "Your senior mobile engineer on demand for continuous sprints and feature releases.",
+      tagline: "Your senior engineer on demand for continuous sprints and feature releases.",
       price: "$1,500",
       priceSub: "Per month / flexible",
       timeline: "Ongoing Retainer",

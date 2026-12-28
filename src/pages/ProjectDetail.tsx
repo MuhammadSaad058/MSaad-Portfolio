@@ -154,6 +154,30 @@ const ProjectDetail = () => {
           </div>
         </section>
 
+        {project.gallery && (
+          <section aria-labelledby="screens-heading" className="mb-16">
+            <h2 id="screens-heading" className="text-2xl sm:text-3xl font-bold font-heading text-white">
+              Inside the app
+            </h2>
+            <div className="mt-8 grid grid-cols-2 md:grid-cols-4 gap-x-4 sm:gap-x-6 gap-y-8">
+              {project.gallery.map((screen) => (
+                <figure key={screen.src}>
+                  <img
+                    src={screen.src}
+                    alt={screen.alt}
+                    width={600}
+                    height={1154}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-auto rounded-2xl border border-white/10"
+                  />
+                  <figcaption className="mt-3 text-sm text-slate-300">{screen.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </section>
+        )}
+
         {/* Narrative Deep Dive: Challenge, Solution, Contribution */}
         <section aria-labelledby="technical-details-heading" className="space-y-12 mb-16">
           <h2 id="technical-details-heading" className="text-2xl sm:text-3xl font-bold font-heading text-white">
@@ -227,10 +251,10 @@ const ProjectDetail = () => {
         {/* Direct Conversion CTA Section */}
         <section aria-labelledby="cta-heading" className="p-8 sm:p-10 rounded-3xl bg-[#0d1424] border border-white/10 text-center relative overflow-hidden">
           <h2 id="cta-heading" className="text-2xl sm:text-3xl font-bold font-heading text-white mb-3">
-            Need a Similar Application Built for Your Startup?
+            Want something like this for your business?
           </h2>
           <p className="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto mb-8">
-            I build production-grade, 60fps mobile applications with React Native and Flutter. From initial architecture to App Store submission in 2–4 weeks.
+            I build mobile apps, websites, AI chatbots and games, from the first idea to launch.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">

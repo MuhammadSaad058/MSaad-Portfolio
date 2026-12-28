@@ -36,8 +36,8 @@ const Navbar = () => {
   }, []);
 
   const navItems = [
-    { label: t.nav.projects, href: "projects" },
     { label: t.nav.services, href: "services" },
+    { label: t.nav.projects, href: "projects" },
     { label: t.nav.about, href: "about" },
     { label: t.nav.experience, href: "experience" },
     { label: t.nav.pricing, href: "pricing" },
@@ -137,14 +137,14 @@ const Navbar = () => {
 
             {/* Primary Order Your App CTA (Shortened label on very small screens) */}
             <a
-              href="https://wa.me/923346664252?text=Hi%20Saad,%20I%20would%20like%20to%20order%20an%20app%20project"
+              href="https://wa.me/923346664252?text=Hi%20Saad,%20I%20would%20like%20to%20start%20a%20project"
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => trackEvent("contact_whatsapp", { source: "navbar_order_app" })}
               className="inline-flex items-center gap-1 px-2.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-xs font-bold text-slate-950 transition-all whitespace-nowrap shrink-0 bg-cyan-400 hover:bg-cyan-300"
             >
               <span className="hidden sm:inline">{t.nav.orderApp}</span>
-              <span className="sm:hidden">Order</span>
+              <span className="sm:hidden">WhatsApp</span>
               <ArrowUpRight className="w-3.5 h-3.5 shrink-0" />
             </a>
 
@@ -222,7 +222,7 @@ const Navbar = () => {
                     <span>{t.nav.resume} (PDF)</span>
                   </button>
                   <a
-                    href="https://wa.me/923346664252?text=Hi%20Saad,%20I%20would%20like%20to%20discuss%20a%20mobile%20project"
+                    href="https://wa.me/923346664252?text=Hi%20Saad,%20I%20would%20like%20to%20discuss%20a%20project"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex-1 py-2.5 rounded-xl text-xs font-bold text-center text-slate-950 transition-all flex items-center justify-center gap-1.5 bg-emerald-400 hover:bg-emerald-300"

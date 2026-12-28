@@ -14,6 +14,8 @@ export interface ProjectItem {
   fullImage: string;
   /** Small version of the store screenshot for grids */
   posterImage: string;
+  /** Extra screens shown on the case-study page */
+  gallery?: { src: string; alt: string; caption: string }[];
   imageAlt: string;
   summary: string;
   problem: string;
@@ -38,9 +40,15 @@ export const projectsData: ProjectItem[] = [
     badgeType: "Mobile App",
     liveStoreType: "both",
     iconImage: "/talk2learn-logo.webp",
-    fullImage: "/talk2learn-screen.webp",
+    fullImage: "/talk2learn/rooms.webp",
     posterImage: "/posters/talk2learn.webp",
-    imageAlt: "Talk2Learn mobile app interface displaying live audio video conversation rooms powered by Agora WebRTC",
+    imageAlt: "Talk2Learn rooms screen listing live Spanish, French and English conversation rooms to join",
+    gallery: [
+      { src: "/talk2learn/live-room.webp", alt: "Talk2Learn live room with four speakers, microphone, camera and raise hand controls", caption: "Live voice and video room" },
+      { src: "/talk2learn/watch-party.webp", alt: "Talk2Learn room with a shared video playing for everyone", caption: "Watch party" },
+      { src: "/talk2learn/private-room.webp", alt: "Talk2Learn invite sheet with a private room code to share", caption: "Private room invite" },
+      { src: "/talk2learn/chat.webp", alt: "Talk2Learn private chat with a voice note, reply and reaction", caption: "Private messages" },
+    ],
     summary:
       "High-performance cross-platform language learning application featuring multi-user live audio and video streaming rooms, real-time presence indicators, and low-latency interactive discussion channels.",
     problem:
@@ -89,10 +97,10 @@ export const projectsData: ProjectItem[] = [
     challenges:
       "Ensuring 100% offline-first reliability and sub-second calculation of progressive health milestone percentages across background app cycles without consuming excessive battery life.",
     roleAndContribution:
-      "Conceived, designed, and programmed the application from scratch. Built custom animation loops, local storage schema, and executed Google Play Store deployment and user rating acquisition.",
+      "Conceived, designed, and programmed the application from scratch. Built custom animation loops, local storage schema, and published it on Google Play.",
     metrics: [
       { label: "Platform", value: "Google Play Live" },
-      { label: "Rating", value: "4.9 ★" },
+      { label: "Connection", value: "Works offline" },
       { label: "Framework", value: "Flutter & Material 3" },
       { label: "Data Model", value: "Local Storage Offline" },
     ],

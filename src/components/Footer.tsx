@@ -28,7 +28,7 @@ const Footer = () => {
               Muhammad Saad
             </span>
             <p className="text-sm text-slate-400 max-w-sm leading-relaxed">
-              Software Engineer and Full-Stack Developer specializing in web applications (React, Next.js), cross-platform mobile apps (React Native, Flutter), and scalable cloud backends.
+              Full-stack AI developer for business websites, AI chatbots, mobile apps, web apps and games.
             </p>
             <div className="flex items-center gap-3 pt-2">
               <a
